@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Axium Vision</title>
+    <description>Software updates for Axium Vision</description>
+    <language>en</language>
+    <item>
+      <title>Axium Vision 0.3.0-alpha.3</title>
+      <pubDate>Sun, 29 Nov 2026 21:24:17 +0000</pubDate>
+      <sparkle:version>25</sparkle:version>
+      <sparkle:shortVersionString>0.3.0-alpha.3</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Distribution and software updates.</p>
+<h3>New Features</h3>
+<ul><li>Added software updates: Axium Vision ▸ Check for Updates…, and a Software Updates section in Settings with the release channel, automatic checks, and Version History.</li><li>Update notifications wait until production is over. Downloading and installing are separate steps you choose; Axium Vision never installs, quits or restarts on its own.</li><li>Added the DeckLink Clock Log to the evaluation package, to record how steady each SDI output&#x27;s timing is over 30 or 60 minutes or longer.</li></ul>
+<h3>Improvements</h3>
+<ul><li>Before an update is installed, Axium Vision saves a copy of your library, settings and the current version.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>No user-facing fixes in this release.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Alpha release: rehearse before using it in a service.</li><li>DeckLink support has still been tested with simulated cards only.</li><li>Axium Vision is not yet signed with an Apple Developer ID, so macOS asks you to confirm the first time you open it.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.3.0-alpha.3-build.25/Axium-Vision-0.3.0-alpha.3-25.zip" length="28670817" type="application/octet-stream" sparkle:edSignature="1Yh+yNU+7msGwGuwZNxTBz1Vxv6CeC6/5OsULZcaqE6+2Bg49uW+CvFss8nAxsyxhIk4qZjbPgxHyLeqFHq8AQ=="/>
+    </item>
+  </channel>
+</rss>
