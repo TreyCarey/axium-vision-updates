@@ -10,6 +10,17 @@
       "edSignature": "1Yh+yNU+7msGwGuwZNxTBz1Vxv6CeC6/5OsULZcaqE6+2Bg49uW+CvFss8nAxsyxhIk4qZjbPgxHyLeqFHq8AQ==",
       "notesHTML": "<p>Distribution and software updates.</p>\n<h3>New Features</h3>\n<ul><li>Added software updates: Axium Vision \u25b8 Check for Updates\u2026, and a Software Updates section in Settings with the release channel, automatic checks, and Version History.</li><li>Update notifications wait until production is over. Downloading and installing are separate steps you choose; Axium Vision never installs, quits or restarts on its own.</li><li>Added the DeckLink Clock Log to the evaluation package, to record how steady each SDI output&#x27;s timing is over 30 or 60 minutes or longer.</li></ul>\n<h3>Improvements</h3>\n<ul><li>Before an update is installed, Axium Vision saves a copy of your library, settings and the current version.</li></ul>\n<h3>Bug Fixes</h3>\n<ul><li>No user-facing fixes in this release.</li></ul>\n<h3>Important Known Limitations</h3>\n<ul><li>Alpha release: rehearse before using it in a service.</li><li>DeckLink support has still been tested with simulated cards only.</li><li>Axium Vision is not yet signed with an Apple Developer ID, so macOS asks you to confirm the first time you open it.</li></ul>\n",
       "date": "2026-11-29T21:24:17+00:00"
+    },
+    {
+      "version": "0.3.0-alpha.3",
+      "build": 44,
+      "channel": "alpha",
+      "minimumSystemVersion": "12.0",
+      "url": "https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.3.0-alpha.3-build.44/Axium-Vision-0.3.0-alpha.3-44.zip",
+      "length": 29831691,
+      "edSignature": "c9liR+u0rXMCQkvpaBcJ16q3Iu8wwmJzoD6smG6i4r4mSnOQ//7t5FreiwA52nTFR+ltoNvYIaoRIyFhML7IAw==",
+      "notesHTML": "<p>Interim hardware testing build (Alpha channel). It carries the DeckLink output correction for testing on real hardware, together with unfinished 0.4.0 work. It is not the 0.4.0 release.</p>\n<h3>New Features</h3>\n<ul><li>DeckLink outputs now choose their signal format automatically. Each connector is asked which formats it accepts, and ordinary SDI fill plays as 10-bit or 8-bit YUV 4:2:2, the format SDI carries.</li><li>Settings \u25b8 Screens: a DeckLink output&#x27;s Signal format can be left on Automatic or set to 10-bit YUV, 8-bit YUV or RGB.</li></ul>\n<h3>Improvements</h3>\n<ul><li>SDI output diagnostics show the signal format in use and each format the connector accepted or refused, so a refusal can be read and reported.</li><li>Key and fill outputs keep their transparency. If a connector cannot key the chosen mode, the output says so and waits instead of turning keying off.</li><li>Also includes 0.4.0 work in progress, including slide editor fixes. This work is unfinished and may change before 0.4.0.</li></ul>\n<h3>Bug Fixes</h3>\n<ul><li>Fixed DeckLink outputs that never started with &quot;This DeckLink connector cannot play that format from BGRA frames&quot; (seen on a DeckLink Duo 2 SDI output at 1080p 59.94).</li></ul>\n<h3>Important Known Limitations</h3>\n<ul><li>The DeckLink correction has been checked with simulated cards only. It has not yet been confirmed on physical DeckLink hardware.</li><li>This is a testing build. Unfinished 0.4.0 features may be incomplete, and the release notes for 0.4.0 will replace these.</li><li>This build has the same version number as build 25; Software Updates offers it because its build number is higher.</li></ul>\n",
+      "date": "2026-11-30T00:48:58+00:00"
     }
   ]
 }

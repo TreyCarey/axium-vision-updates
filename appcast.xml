@@ -5,7 +5,26 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
-      <title>Axium Vision 0.3.0-alpha.3</title>
+      <title>Axium Vision 0.3.0-alpha.3 (build 44)</title>
+      <pubDate>Mon, 30 Nov 2026 00:48:58 +0000</pubDate>
+      <sparkle:version>44</sparkle:version>
+      <sparkle:shortVersionString>0.3.0-alpha.3</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Interim hardware testing build (Alpha channel). It carries the DeckLink output correction for testing on real hardware, together with unfinished 0.4.0 work. It is not the 0.4.0 release.</p>
+<h3>New Features</h3>
+<ul><li>DeckLink outputs now choose their signal format automatically. Each connector is asked which formats it accepts, and ordinary SDI fill plays as 10-bit or 8-bit YUV 4:2:2, the format SDI carries.</li><li>Settings ▸ Screens: a DeckLink output&#x27;s Signal format can be left on Automatic or set to 10-bit YUV, 8-bit YUV or RGB.</li></ul>
+<h3>Improvements</h3>
+<ul><li>SDI output diagnostics show the signal format in use and each format the connector accepted or refused, so a refusal can be read and reported.</li><li>Key and fill outputs keep their transparency. If a connector cannot key the chosen mode, the output says so and waits instead of turning keying off.</li><li>Also includes 0.4.0 work in progress, including slide editor fixes. This work is unfinished and may change before 0.4.0.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Fixed DeckLink outputs that never started with &quot;This DeckLink connector cannot play that format from BGRA frames&quot; (seen on a DeckLink Duo 2 SDI output at 1080p 59.94).</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>The DeckLink correction has been checked with simulated cards only. It has not yet been confirmed on physical DeckLink hardware.</li><li>This is a testing build. Unfinished 0.4.0 features may be incomplete, and the release notes for 0.4.0 will replace these.</li><li>This build has the same version number as build 25; Software Updates offers it because its build number is higher.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.3.0-alpha.3-build.44/Axium-Vision-0.3.0-alpha.3-44.zip" length="29831691" type="application/octet-stream" sparkle:edSignature="c9liR+u0rXMCQkvpaBcJ16q3Iu8wwmJzoD6smG6i4r4mSnOQ//7t5FreiwA52nTFR+ltoNvYIaoRIyFhML7IAw=="/>
+    </item>
+    <item>
+      <title>Axium Vision 0.3.0-alpha.3 (build 25)</title>
       <pubDate>Sun, 29 Nov 2026 21:24:17 +0000</pubDate>
       <sparkle:version>25</sparkle:version>
       <sparkle:shortVersionString>0.3.0-alpha.3</sparkle:shortVersionString>
