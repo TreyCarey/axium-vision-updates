@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.4.0-alpha.2</title>
+      <pubDate>Mon, 30 Nov 2026 18:30:20 +0000</pubDate>
+      <sparkle:version>98</sparkle:version>
+      <sparkle:shortVersionString>0.4.0-alpha.2</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Custom output target.</p>
+<h3>New Features</h3>
+<ul><li>Configure Screens ▸ Output Target is now Full or Custom. Custom places the screen&#x27;s canvas at an exact rectangle in the output signal: X, Y, Width and Height in pixels, with steppers, and a scaled picture of the signal.</li><li>The canvas and the signal are independent. A 1920 × 540 LED wall canvas can go out on a 1920 × 1080 SDI signal at Y 0 or Y 540, pixel for pixel, never stretched. The rest of the signal is black, or transparent on keyed screens.</li><li>Switching to Full and back to Custom keeps your Custom values.</li></ul>
+<h3>Improvements</h3>
+<ul><li>The Theme Designer edits a theme at the canvas size and shape of the screen that uses it, not always 16:9.</li><li>Identify on an output with a Custom target shows its rectangle in the label.</li><li>With a Custom target the frame is sent to the DeckLink card at signal size, with no extra scaling step.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Configure Screens: the output settings no longer stay blank when Screens opens.</li><li>Apply uses a value you are still typing, and stops with an explanation if that value cannot be used. Revert also discards it.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Custom output targets are verified with simulated DeckLink outputs on this Mac, not yet on the POK DeckLink card or LED processor.</li><li>Two screens cannot share one physical output; each output carries one screen.</li><li>A window output always uses Full. A display output is checked against its resolution only while it is connected.</li><li>Alpha release: rehearse before using it in a service.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.4.0-alpha.2-build.98/Axium-Vision-0.4.0-alpha.2-98.zip" length="34222985" type="application/octet-stream" sparkle:edSignature="zA4AKPGBgTPhgxHuZ5TPj95uBncGzdZA/ezWF1qFB6ZDaXiegspsXM/CtlJUwK2MneU5mTJYbIoYRpEkne44DQ=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.4.0-alpha.1</title>
       <pubDate>Mon, 30 Nov 2026 17:12:51 +0000</pubDate>
       <sparkle:version>94</sparkle:version>
