@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.4.0-alpha.3</title>
+      <pubDate>Mon, 30 Nov 2026 19:58:12 +0000</pubDate>
+      <sparkle:version>101</sparkle:version>
+      <sparkle:shortVersionString>0.4.0-alpha.3</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Output colour, SDI Key/Fill and a simpler Screen Configuration.</p>
+<h3>New Features</h3>
+<ul><li>Separate Key/Fill on any two DeckLink outputs (Configure Screens ▸ Alpha Key): the fill on one connector, a greyscale key on another, both from the same picture.</li><li>The card needs no keyer of its own, and both outputs keep 10-bit or 8-bit YUV.</li><li>Choose Premultiplied or Straight alpha and a video delay of 0–10 frames. Fill and Key previews show what each output carries.</li><li>If either output of a Key/Fill pair cannot start, neither plays, so the fill never goes out without its key.</li><li>Test Patterns ▸ Colour Reference: bars, grey steps, skin tones, blues and ramps, with a matching picture and a table of expected values for side-by-side comparison with ProPresenter.</li><li>Rename screens and groups in place: double-click the name, or right-click ▸ Rename. Return keeps the name, Escape cancels, and Apply/Revert work as for any other change.</li></ul>
+<h3>Improvements</h3>
+<ul><li>Screen Configuration fits a window about 860 points wide: the Settings list is hidden while you configure screens (All Settings brings it back), and longer explanations moved behind ? buttons.</li><li>The Add Screen menu lists System Displays, Blackmagic Design, Syphon, Virtual and Other.</li><li>DeckLink connectors are grouped by card with short names such as &quot;DeckLink Quad (7)&quot;. A connector in use is marked and cannot be chosen twice.</li><li>The &quot;Transmit to this output&quot; checkbox is gone. An output that was turned off stays off, with a Turn On This Output button.</li><li>Diagnostics moved from Settings to Engine ▸ Connection and Output Timing…. Help ▸ Export Diagnostic Report… saves a report to send us.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Display outputs (projectors, LED processors, converters) are no longer colour-matched by macOS to the profile each device reports.</li><li>A device that reported wrong colours could turn blue towards purple. SDI outputs were already exact.</li><li>Previews of keyed screens now show transparency instead of black.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Output colour and Key/Fill were verified in software and with simulated DeckLink outputs on this Mac, not yet on the POK card, projectors or switcher. Fill and key timing on a real card has not been measured.</li><li>A key output carries only its fill&#x27;s key; it cannot also carry a screen.</li><li>Alpha release: rehearse before using it in a service.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.4.0-alpha.3-build.101/Axium-Vision-0.4.0-alpha.3-101.zip" length="34365726" type="application/octet-stream" sparkle:edSignature="XkTk6qZfQoExkAhRLQ5gUgce9MfKmXLaFKoMDhJSu8dybfTeUGKSpPYUN4RSJvZ9nvBUYr4d5R2og4TXWICvCg=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.4.0-alpha.2</title>
       <pubDate>Mon, 30 Nov 2026 18:30:20 +0000</pubDate>
       <sparkle:version>98</sparkle:version>
