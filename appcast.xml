@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.4.0-alpha.5</title>
+      <pubDate>Mon, 30 Nov 2026 22:32:19 +0000</pubDate>
+      <sparkle:version>104</sparkle:version>
+      <sparkle:shortVersionString>0.4.0-alpha.5</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Workflow corrections: a slide grid that follows the window, reliable Configure Screens, editable output modes and media behavior.</p>
+<h3>New Features</h3>
+<ul><li>Media Browser ▸ right-click ▸ Behavior ▸ Background or Foreground, ticked with the current choice. Works on several images and videos at once.</li><li>Background media plays behind slide text and keeps playing across slide changes until it is replaced or cleared.</li><li>Foreground media plays on the foreground media layer and is cleared on its own.</li><li>Double-click, dragging onto slides and inserting media slides follow each item&#x27;s behavior. Choosing a behavior never puts anything on air.</li><li>Configure Screens ▸ Hardware: the Mode of a DeckLink output can be changed after it is assigned, for example between 1080i59.94 and 1080p59.94.</li><li>Changing the mode keeps the screen, its canvas, Output Target, Key/Fill and SDI level setting.</li><li>If the device cannot start the new mode, the previous configuration is restored and the reason is shown.</li></ul>
+<h3>Improvements</h3>
+<ul><li>The Hardware tab is now two compact columns: Output, Mode and Format on the left; Output Target and the Custom X, Y, W, H on the right.</li><li>Format shows the dynamic range sent: SDR (Rec. 709). HDR output is not available.</li><li>A Custom output target that no longer fits a new mode is explained and blocks Apply. It is never changed or stretched.</li><li>Media without a chosen behavior keeps working as before: Backgrounds play as background, Videos and Images as foreground.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>The slide grid now resizes with the window, the panels and the Media Browser. Columns follow the width and slides are never cut off.</li><li>Selection, the live slide and the scroll position are kept while the grid resizes.</li><li>Configure Screens now shows the full configuration the first time it opens after launch.</li><li>Apply stays unavailable until the configuration has loaded, so an empty configuration can never be applied.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Mode changes and media behavior have been checked with simulated DeckLink cards only, not yet on real hardware.</li><li>Fill and key timing on a real card has still not been measured.</li><li>Alpha release: rehearse before using it in a service.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.4.0-alpha.5-build.104/Axium-Vision-0.4.0-alpha.5-104.zip" length="34723587" type="application/octet-stream" sparkle:edSignature="VAPHWmvNdEKFg6v9/wiT+GOnfOiq6lBQswqkjqD/0ev8RV9uQOpIry5lmAQQssn+/n80pDvyjmqwW+RJZ7SVDQ=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.4.0-alpha.4</title>
       <pubDate>Mon, 30 Nov 2026 21:32:58 +0000</pubDate>
       <sparkle:version>103</sparkle:version>
