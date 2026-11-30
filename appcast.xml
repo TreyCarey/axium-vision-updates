@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.4.0-alpha.4</title>
+      <pubDate>Mon, 30 Nov 2026 21:32:58 +0000</pubDate>
+      <sparkle:version>103</sparkle:version>
+      <sparkle:shortVersionString>0.4.0-alpha.4</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>A stability and diagnostic update: a crash fix, DeckLink diagnostics, an SDI level setting and a full-size main window.</p>
+<h3>New Features</h3>
+<ul><li>Help ▸ Collect DeckLink Diagnostics… saves one folder to send us: each running DeckLink output&#x27;s format, mode, SDI settings, timing and one captured frame.</li><li>The folder also lists every DeckLink connector&#x27;s settings, including one ProPresenter is playing out on, so the two can be compared.</li><li>Collecting diagnostics never changes the card or Desktop Video Setup, and outputs keep playing.</li><li>New SDI level setting for DeckLink outputs at 1080p 50, 59.94 or 60 (Configure Screens ▸ Alpha Key).</li><li>New outputs use SMPTE Level B, Blackmagic&#x27;s default. SMPTE Level A is available as a manual override.</li><li>Use Device Setting leaves the level to Desktop Video Setup. Outputs set up before this version keep it.</li><li>The level is set only while Axium Vision plays out and is put back afterwards. Desktop Video Setup is not changed.</li><li>If the card refuses the chosen level, the output does not start. The other level is never used instead.</li></ul>
+<h3>Improvements</h3>
+<ul><li>The main window opens filling the screen, with the menu bar and Dock still visible (not full-screen mode).</li><li>The window&#x27;s size and position are remembered. If its display is disconnected, it opens on the main display.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Fixed a crash when drag-selecting in the media bin, for example while inserting images.</li><li>During that crash, live output kept running and the operator window reconnected after reopening.</li><li>The test-pattern banner in Configure Screens no longer widens the Settings window.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>1080p 50, 59.94 and 60 output with SMPTE Level B has not yet been checked on a real DeckLink card and LED processor.</li><li>The SDI level setting and diagnostics have been checked with simulated DeckLink cards only.</li><li>Fill and key timing on a real card has still not been measured.</li><li>Alpha release: rehearse before using it in a service.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.4.0-alpha.4-build.103/Axium-Vision-0.4.0-alpha.4-103.zip" length="34599650" type="application/octet-stream" sparkle:edSignature="a0Kn6l4sppaeD7SGm5uh+3UWcLLk9b4VKHzd3bWbd9yFPPv5/tbCnoh0fn2I0n9wb8DPP2ZCIbo1h0OwzO/vCQ=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.4.0-alpha.3</title>
       <pubDate>Mon, 30 Nov 2026 19:58:12 +0000</pubDate>
       <sparkle:version>101</sparkle:version>
