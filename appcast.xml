@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.4.0-alpha.9</title>
+      <pubDate>Tue, 01 Dec 2026 03:18:23 +0000</pubDate>
+      <sparkle:version>108</sparkle:version>
+      <sparkle:shortVersionString>0.4.0-alpha.9</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Rendering accuracy, output configuration and operator refinements: thumbnails that match the screen, presentation-wide text on every output, a Logo page, a simpler update and quit flow, a new app icon and Slides by Group.</p>
+<h3>New Features</h3>
+<ul><li>Settings ▸ Logo: choose what Clear to Logo shows, from the Media Browser or a file, with a preview, scaling, alignment, video loop, transition and what to do if the media is missing.</li><li>Each screen can inherit the global logo, show its own or show none, with Reset to Global. A Look can still change a screen&#x27;s logo when it is made live.</li><li>Choosing or previewing a logo never puts it on air. A logo already showing stays until the next Clear to Logo.</li><li>Slides by Group: click the options button (…) next to the thumbnail size slider and tick Slides by Group. Each group starts its own row with its name above it, in a presentation and in the Continuous Playlist.</li><li>Slides by Group follows the arrangement: a chorus sung three times shows as three rows. It changes the view only, never the presentation or what is on air.</li><li>New app icon.</li></ul>
+<h3>Improvements</h3>
+<ul><li>Slide thumbnails are laid out at the shape of the screen they preview, so line breaks match that screen, including wide LED walls.</li><li>Text formatting for the whole presentation now applies to all outputs by default, including broadcast and other themed screens. Each screen keeps its own layout, and formatting set for one screen still wins.</li><li>Text size for all outputs scales each screen&#x27;s own size instead of setting one size everywhere. Capitals and other formatting never change the words you typed.</li><li>The Content &amp; Routing page is gone. What each screen shows when no Look changes it is now under Configure Screens ▸ Content Defaults, and the logo is under Settings ▸ Logo.</li><li>Settings keeps the size you give it, scrolls inside each page and no longer grows when you change pages.</li><li>The arrangement editor in Edit has been removed; the Arrangement Builder in Show (⌥⌘A) does everything it did. Your arrangements are unchanged.</li><li>Software updates: Skip This Version, Remind Me Later, Download or Install &amp; Relaunch, which downloads, verifies, quits safely, installs and reopens in one step. Axium Vision keeps running while it downloads.</li><li>If production appears to be active when you install, Axium Vision asks once more before quitting. Updates are never installed automatically.</li><li>Quitting asks &quot;Are you sure you want to quit Axium Vision?&quot; with Cancel and Quit. Return quits, Escape cancels, and holding or repeating ⌘Q never confirms.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Capitals and other text formatting applied to the whole presentation did not reach broadcast screens.</li><li>Thumbnails could wrap lines differently from the screen they represent.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Text formatting applied to &quot;Audience screens&quot; before this version stays on audience screens. Apply it again with &quot;All outputs&quot; to reach every screen.</li><li>These changes have been checked on a Mac with simulated outputs, not yet with real-world testing on output hardware.</li><li>Alpha release: rehearse before using it in a service.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.4.0-alpha.9-build.108/Axium-Vision-0.4.0-alpha.9-108.zip" length="35561901" type="application/octet-stream" sparkle:edSignature="c5rtmg7b4MFmwSyuaA5qWCRUV4TF8pCuz8KlzX1akd4K0Cwv8HdDKMARiZzql7gP+MJ1rwSeCP/wC8Nd9+Z/Bw=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.4.0-alpha.8</title>
       <pubDate>Tue, 01 Dec 2026 02:20:36 +0000</pubDate>
       <sparkle:version>107</sparkle:version>
