@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.4.0-alpha.7</title>
+      <pubDate>Tue, 01 Dec 2026 00:54:06 +0000</pubDate>
+      <sparkle:version>106</sparkle:version>
+      <sparkle:shortVersionString>0.4.0-alpha.7</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Functional corrections: lyrics beyond Maximum Lines, a compact Theme popover, playlist reordering, in-place Quick Edit, slide editor images and a 66-book King James Version.</p>
+<h3>New Features</h3>
+<ul><li>Service playlists can be reordered by dragging them in the sidebar. The order is kept after a restart, Edit ▸ Undo and Redo work, and reordering never changes a playlist&#x27;s items or what is live.</li></ul>
+<h3>Improvements</h3>
+<ul><li>Quick Edit now opens beside the slide you are editing, showing the slide as it is rendered. Click the text and type; formatting stays as it is. The slide&#x27;s tile is outlined while you edit.</li><li>Quick Edit saves automatically and uses the current edit scope. There is no Done button and no scope menu: press Esc or click elsewhere to finish. Edit ▸ Undo reverses the change.</li><li>Quick Edit never takes a slide live. Editing the slide that is on air changes nothing on the outputs. Click the slide again to show the edited text; the background and media keep playing.</li><li>The Theme popover opens under the Theme button. It is compact, with three columns, search, favorites and recently used themes. It stays open after you apply a theme and closes with Esc or a click outside it.</li><li>The Engine menu is gone. Connection and Output Timing, Restart Outputs, Export Diagnostic Report and Collect DeckLink Diagnostics are in the Help menu. Start Engine appears there only when the engine is stopped.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Lyrics with more lines than the theme&#x27;s Maximum Lines no longer shrink. Extra lines keep the normal size and the text grows according to its vertical alignment.</li><li>Thumbnails, the editor, previews, Linked Graphics and the outputs all show the same layout for these lyrics.</li><li>Images on a slide now appear in the slide editor and its thumbnails straight away, including images added as slide media. Image objects stay selectable and movable.</li><li>The editor labels slide media so it is not mistaken for an editable object. A missing image file is shown as missing; its reference is never removed.</li><li>The King James Version now has exactly the 66 books of the Old and New Testaments. The Apocrypha that came with the source text has been removed. Book lists, search, autocomplete and shorthand use the 66 books.</li><li>Saved passages and service items that refer to a removed book are kept. They show a message instead of disappearing.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Quick Edit edits the text only. Use Edit for anything else, such as layout or images.</li><li>Quick Edit shows the slide on the first audience screen, like the slide thumbnails.</li><li>Images in the slide editor come from the slide&#x27;s media. A slide with its own background shows that background instead.</li><li>These changes have been checked on a Mac with simulated outputs, not yet with real-world testing on output hardware.</li><li>Alpha release: rehearse before using it in a service.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.4.0-alpha.7-build.106/Axium-Vision-0.4.0-alpha.7-106.zip" length="34989764" type="application/octet-stream" sparkle:edSignature="yvO9nPNhXHh/RcbXrX1rwbJXQAb9xtmCDcYQkHA+0j2AenZsSsp640dNKXRHbZiO1iLn+oslF9yep8R5PZbsCQ=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.4.0-alpha.6</title>
       <pubDate>Mon, 30 Nov 2026 23:38:23 +0000</pubDate>
       <sparkle:version>105</sparkle:version>
