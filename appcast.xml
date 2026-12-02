@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2</title>
+      <pubDate>Wed, 02 Dec 2026 18:00:44 +0000</pubDate>
+      <sparkle:version>124</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Optional diagnostics and problem reporting: connect a Mac to Axium Vision Console with an enrollment code to share only what you choose, and report a problem from inside the app. Nothing is shared unless you connect and turn it on.</p>
+<h3>New Features</h3>
+<ul><li>Help ▸ Report a Problem… describes what went wrong, what you expected and how to reach you. Preview shows exactly what the report contains before anything is sent, and Export… saves it to a file you can send another way.</li><li>Settings ▸ Registration connects this Mac to Axium Vision Console with an enrollment code from your Axium Vision contact. Before connecting, you see which organization and installation the code belongs to.</li><li>Settings ▸ Privacy &amp; Diagnostics lets you choose each kind of report separately: Installation Status &amp; Inventory, Crash &amp; Error Reports, Performance Diagnostics and Feature Usage Analytics. Every kind is off until you turn it on.</li><li>Each kind of report has an example you can read before turning it on, and Export Diagnostics… saves what this Mac has collected to a file.</li><li>Screen names are shared only if you turn on Include screen names. They are off by default, and names with accented letters, curly quotes and dashes, such as &quot;Stage — Singers&quot;, are kept exactly.</li><li>Disconnect… stops all reporting at once and can ask for this Mac&#x27;s reports to be deleted.</li><li>Read the Privacy Policy opens the privacy policy from Settings ▸ Privacy &amp; Diagnostics.</li></ul>
+<h3>Improvements</h3>
+<ul><li>Axium Vision works fully without registration, without reporting and without an internet connection. A Mac that is not connected sends nothing.</li><li>Reporting runs in the background at low priority and never waits for the network. Reports wait on the Mac when the internet is unavailable and are sent gradually when it returns, so a backlog does not flood the connection.</li><li>Turning a kind of report off deletes the reports of that kind that were still waiting to be sent.</li><li>Reports describe the Mac, its outputs and how Axium Vision ran. They never include your songs, lyrics, slides, media, file names, sermon notes or service content.</li><li>A measurement Axium Vision does not take is reported as not measured, never as zero.</li><li>If a code belongs to a different Axium Vision Console than this version uses, the connection is refused and the code is not used up.</li></ul>
+<h3>Bug Fixes</h3>
+<p>No bug fixes in this release.</p>
+<h3>Important Known Limitations</h3>
+<ul><li>After an update, macOS may ask once whether this version of Axium Vision can use its saved Console connection. Until you choose Settings ▸ Registration ▸ Allow Keychain Access…, reports wait on the Mac and nothing is lost.</li><li>Connecting needs an enrollment code from your Axium Vision contact. Reporting is not available to everyone yet.</li><li>Extended live-output testing with reporting turned on, long offline periods, DeckLink hardware, Intel Macs and older macOS versions are still being verified. Rehearse before relying on reporting during a service.</li><li>This build is not signed with an Apple Developer ID. The first time you open it, Control-click the app and choose Open.</li><li>Alpha release: rehearse before using it in a service.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2-build.124/Axium-Vision-0.5.0-alpha.2-124.zip" length="39761201" type="application/octet-stream" sparkle:edSignature="ZNW0Jxra+ZDLv3CzA8I1zZIHy2uiAocpQMgDP84mfSWyoST+mmMxnT3QdQvavSl9JmmjGWRiCCj5JAO3r25aAw=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.1</title>
       <pubDate>Tue, 01 Dec 2026 20:36:45 +0000</pubDate>
       <sparkle:version>110</sparkle:version>
