@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.4</title>
+      <pubDate>Thu, 03 Dec 2026 03:31:20 +0000</pubDate>
+      <sparkle:version>128</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.4</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Clean DeckLink input audio, media settings that follow your media everywhere, background effects over logos, and simpler privacy, menu-bar and theme controls.</p>
+<h3>New Features</h3>
+<ul><li>Scripture background effects also blur and dim a logo shown behind scripture, including video logos, which keep playing.</li><li>DeckLink input settings and the saved diagnostics show audio delivery details (packet size, timing gaps and buffer health).</li></ul>
+<h3>Improvements</h3>
+<ul><li>Privacy &amp; Diagnostics now has one choice: Share diagnostics and usage information. It is off until you turn it on, and the list below it says what is shared.</li><li>If you allowed only some kinds of reports in an earlier version, that choice is kept and shown as partly on until you change it.</li><li>The menu-bar menu now shows the output status, Show Axium Vision and Quit Axium Vision. Quit asks the usual question first.</li><li>The Theme button shows two larger previews per row. One click applies a theme to the whole presentation for that theme&#x27;s outputs, and Undo reverses it.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Fixed: audio from a DeckLink input could sound choppy or robotic with interlaced or 25/30 fps signals (for example 1080i59.94).</li><li>Fixed: a video or image added to a service on its own ignored its Media Inspector settings, such as Scale to Fill. Later changes now apply too.</li><li>Fixed: scripture background effects did not affect a logo shown behind scripture.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>The DeckLink audio fix was verified with simulated DeckLink input only. It is not yet confirmed on DeckLink hardware.</li><li>A logo shown in front of scripture, or on a transparent output, is not blurred or dimmed.</li><li>Tested with simulated outputs on Apple silicon; older Intel Macs and macOS 12–15 are not yet verified.</li><li>This build is not signed with an Apple Developer ID. The first time you open it, Control-click the app and choose Open.</li><li>Alpha release: rehearse before using it in a service.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.4-build.128/Axium-Vision-0.5.0-alpha.2.4-128.zip" length="40317730" type="application/octet-stream" sparkle:edSignature="kSDIo+ZMJKO1bLxnj14ZlzSpphPnJ8ev9Z7yYUJUEFj0L15Aa6sN2yseqzx8taSVzj85OyX0LszeLFQXYqvUBQ=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.3</title>
       <pubDate>Thu, 03 Dec 2026 01:23:00 +0000</pubDate>
       <sparkle:version>127</sparkle:version>
