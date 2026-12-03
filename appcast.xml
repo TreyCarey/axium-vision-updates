@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.2</title>
+      <pubDate>Thu, 03 Dec 2026 00:00:36 +0000</pubDate>
+      <sparkle:version>126</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.2</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Bug fixes: the stage message of a Linked Graphic now follows the graphic, and libraries, services, songs and presentations can be renamed in place.</p>
+<h3>New Features</h3>
+<ul><li>Rename libraries, folders, service playlists, songs and presentations in place: double-click the name in the sidebar, or right-click and choose Rename.</li><li>Return saves the new name, Escape cancels, and clicking elsewhere saves. Edit ▸ Undo restores the previous name.</li></ul>
+<h3>Improvements</h3>
+<ul><li>A renamed song or presentation keeps its arrangements, groups, slides, media, actions and information, and every service that uses it shows the new name.</li><li>Renaming never changes what is on air.</li><li>The slide workspace, the service name at the bottom of the window, Service Review, Musical Information, Reflow and search show a new name at once.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Fixed: a Linked Graphic&#x27;s stage message (for example &quot;Welcome graphic is up&quot;) stayed on the stage screens after the graphic was cleared.</li><li>The stage message now leaves when the graphic is cleared by any control: the graphic&#x27;s own Clear, Clear Linked Graphics, Clear All or Clear to Logo.</li><li>When another graphic replaces it, the stage message changes with it. Clearing another layer (slides, background, media, props, audio) leaves it while the graphic is still on air.</li><li>Fixed: after a service was renamed, the old name could stay in views that were already open until you opened something else.</li><li>Fixed: an open Reflow editor could save a song&#x27;s earlier name back after the song was renamed elsewhere.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Double-clicking a song in the sidebar now renames it. To edit its lyrics, right-click it and choose Reflow Lyrics…, or use the Edit workspace.</li><li>A stage message set by a Linked Graphic that shows nothing else stays until that graphic is cleared (its own Clear), as before.</li><li>This build is not signed with an Apple Developer ID. The first time you open it, Control-click the app and choose Open.</li><li>Alpha release: rehearse before using it in a service.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.2-build.126/Axium-Vision-0.5.0-alpha.2.2-126.zip" length="39924834" type="application/octet-stream" sparkle:edSignature="CaxkpTi8yOvuiegI9gCaPxOXVAqqzJ5LvcDqCXH/UUbADUb2SgrnhIG7CZNA1r02UZWJsEwHEj5n/mkdcNHwDQ=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.1</title>
       <pubDate>Wed, 02 Dec 2026 22:58:14 +0000</pubDate>
       <sparkle:version>125</sparkle:version>
