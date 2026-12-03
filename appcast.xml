@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.5.1</title>
+      <pubDate>Thu, 03 Dec 2026 21:14:03 +0000</pubDate>
+      <sparkle:version>135</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.5.1</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>More reliable Remote Control connections, and Trusted Networks for managed networks.</p>
+<h3>New Features</h3>
+<ul><li>Settings ▸ Remote Control ▸ Trusted networks: add, edit or remove IPv4 and IPv6 ranges, such as 192.0.2.0/24, for a managed network that does not use private addresses.</li><li>Devices on a trusted network can connect and ask to pair. Each still needs a pairing code and your approval, and can be revoked at any time.</li></ul>
+<h3>Improvements</h3>
+<ul><li>Invalid, duplicate and overlapping ranges are refused with an explanation, and a very wide range asks before it is added.</li><li>Removing a trusted network disconnects devices on it at once.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Remote devices no longer fail to connect after Axium Vision has been idle for a few minutes. Previously macOS could ask for a keychain password in the background.</li><li>If the Remote Control certificate files are missing, Remote Control now stops with a clear message instead of creating a new certificate that would break existing pairings.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>DeckLink input audio can still stutter on some Macs. This is not fixed in this release, and work on it continues.</li><li>Tested with simulated outputs on Apple silicon; older Intel Macs and macOS 12–15 are not yet verified.</li><li>Alpha release: rehearse before using it in a service.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.5.1-build.135/Axium-Vision-0.5.0-alpha.2.5.1-135.zip" length="40656668" type="application/octet-stream" sparkle:edSignature="IoMd+anNGJ0EBwwwFo3nEC1NxnAGRbzYdqAVN+l4VfcyUzsOi0q/3voGIcBz2K7rxNJqCk7V0Ave+wUyaFCXAg=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.5</title>
       <pubDate>Thu, 03 Dec 2026 18:04:16 +0000</pubDate>
       <sparkle:version>133</sparkle:version>
