@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.3</title>
+      <pubDate>Thu, 03 Dec 2026 01:23:00 +0000</pubDate>
+      <sparkle:version>127</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.3</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Library management, a New Presentation dialog, consistent Uniform Fit text, and automatic background effects for scripture.</p>
+<h3>New Features</h3>
+<ul><li>Scripture background effects: in the Bible workspace, Background Effects can blur and dim the background image or video while scripture is on air. Both are off until you turn them on.</li><li>The background returns to normal automatically when scripture clears or slides replace it. Text and other layers are never affected, and videos keep playing.</li><li>Choose the strength, the dimming and the transition time; Reset Effects turns both off. Your choices are kept after restarting.</li><li>New Presentation dialog: New Song and New Presentation now ask for the name, theme (with a preview), size, library and service playlist first. The last theme, size and library are remembered.</li><li>For a song, New opens the Smart Song Importer with your choices. The song is saved once in the library and added once to the playlist.</li><li>Libraries can be deleted from the sidebar (right-click ▸ Delete Library…) after a confirmation. Their songs and presentations, and every service entry, are kept.</li><li>The built-in Presentations and All Songs libraries can be renamed or hidden. A hidden one comes back from + ▸ Show Library.</li></ul>
+<h3>Improvements</h3>
+<ul><li>Uniform Fit now gives every slide of a presentation the same text size, box size and position on each output, including wide LED walls.</li><li>Choosing Uniform Fit in the slide editor applies it to the whole presentation. The editor shows the size the text is shown at.</li><li>Background effects are drawn on the graphics card at reduced resolution and cost nothing when they are off.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Fixed: slides with the same text size could show different sizes and background boxes when lines were long.</li><li>Fixed: the size shown with Uniform Fit could be saved as a slide&#x27;s own size after editing.</li><li>Fixed: after Go Live in the Bible workspace, the verse selection was lost, so Go Live again after Clear did nothing.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Background effects apply to every screen that shows the background layer; a screen without a background layer is unaffected.</li><li>Effects and the new dialog were tested with simulated outputs on Apple silicon; older Intel Macs and macOS 12–15 are not yet verified.</li><li>This build is not signed with an Apple Developer ID. The first time you open it, Control-click the app and choose Open.</li><li>Alpha release: rehearse before using it in a service.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.3-build.127/Axium-Vision-0.5.0-alpha.2.3-127.zip" length="40228078" type="application/octet-stream" sparkle:edSignature="N7eE40RxZf0Br9KuNqZj1qwu+zLy5/srYOvAbvxolsXjsOwvxhcM315c+5/cJZj9BMTmuFP938ql8E41y0PVCw=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.2</title>
       <pubDate>Thu, 03 Dec 2026 00:00:36 +0000</pubDate>
       <sparkle:version>126</sparkle:version>
