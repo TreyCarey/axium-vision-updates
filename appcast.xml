@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.7</title>
+      <pubDate>Fri, 04 Dec 2026 16:18:38 +0000</pubDate>
+      <sparkle:version>146</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.7</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Remote Control now gives paired remotes the list of outputs and pictures of every slide.</p>
+<h3>New Features</h3>
+<ul><li>Paired remotes, such as the Axium Vision iPad and iPhone app, can now list this computer&#x27;s outputs: each output&#x27;s name, its role (Audience, Broadcast, Stage or other), its size, and whether it is enabled.</li><li>Remotes see changes as they happen, for example when an output is turned off.</li><li>A remote paired with the Stage Manager role sees stage outputs only.</li><li>Paired remotes can now show a picture of every slide of the open presentation, drawn the way the audience sees it, including the slide&#x27;s own background media.</li></ul>
+<h3>Improvements</h3>
+<ul><li>Remote Control now tells remotes which optional features this version supports, so they show only what works.</li><li>Privacy &amp; Diagnostics and the connect window now say that Installation status includes how each run of Axium Vision ended: you quit, an update restarted the app, or the Mac shut down.</li><li>If Installation status is on, Axium Vision asks for your choice again for that category only, and sends how each run ended only after you agree.</li><li>Your other reporting choices stay as they are, and a category you turned off stays off.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>No user-facing bug fixes in this release.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Live previews of what each output is showing come in a later release; remotes get the list of outputs and slide pictures only.</li><li>If a media file is replaced on disk under the same name, remotes may keep showing the old picture of that slide until the slide changes.</li><li>DeckLink input audio can still stutter on some Macs. The audio diagnostic from 0.5.0-alpha.2.6 is still available to help find out why.</li><li>Tested with simulated outputs on Apple silicon; older Intel Macs and macOS 12–15 are not yet verified.</li><li>Alpha release: rehearse before using it in a service.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.7-build.146/Axium-Vision-0.5.0-alpha.2.7-146.zip" length="41111473" type="application/octet-stream" sparkle:edSignature="sJqORzNEmffZPIM8jg/ttVD00SnzswxFNO1ggWmZ7NlQil3z6p5x6EtipWe/JKO2fvGVbOBJJLG4sQud+U34Cw=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.6</title>
       <pubDate>Thu, 03 Dec 2026 23:39:30 +0000</pubDate>
       <sparkle:version>136</sparkle:version>
