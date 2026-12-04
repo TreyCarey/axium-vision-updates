@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.12</title>
+      <pubDate>Fri, 04 Dec 2026 18:19:06 +0000</pubDate>
+      <sparkle:version>151</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.12</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Paired remotes now show which Look is on air and what each Look will change.</p>
+<h3>New Features</h3>
+<ul><li>Remotes mark the Look that is on air, exactly as the Vision Looks panel does.</li><li>Each Look on a remote lists what applying it changes, in the same words as on this computer, so an operator can check before tapping it.</li></ul>
+<h3>Improvements</h3>
+<ul><li>Remotes are updated as soon as a Look is made live, edited, added or removed.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>No user-facing bug fixes in this release.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Looks are created and edited only on this computer.</li><li>DeckLink input audio can still stutter on some Macs. The audio diagnostic from 0.5.0-alpha.2.6 is still available to help find out why.</li><li>Tested with simulated outputs on Apple silicon; older Intel Macs and macOS 12–15 are not yet verified.</li><li>Alpha release: rehearse before using it in a service.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.12-build.151/Axium-Vision-0.5.0-alpha.2.12-151.zip" length="41800906" type="application/octet-stream" sparkle:edSignature="9KPVPIE4mj+6G7fB1hlKP1K7iWJud0k/GQWesQ5jZAgz0xSwjRI71zrgGNruIUMg1XyPauI2+R7y/zatl8fzAA=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.11</title>
       <pubDate>Fri, 04 Dec 2026 17:58:35 +0000</pubDate>
       <sparkle:version>150</sparkle:version>

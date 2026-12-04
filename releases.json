@@ -285,6 +285,17 @@
       "edSignature": "a+8QaRkhK7L+OUnSlpA6u09vCyb2Df9VTYXlhuPbpQrq5E4BuSOPVw3IZ802SoAAYE23gNCOP5dOTBOjiiIBCg==",
       "notesHTML": "<p>Paired remotes can now see and change what each stage screen shows.</p>\n<h3>New Features</h3>\n<ul><li>Remotes list every stage screen with what its standard layout shows: current slide, next slide, section, clock, timer and message.</li><li>A remote with stage message permission, such as a Stage Manager, can turn those items on or off for one stage screen.</li></ul>\n<h3>Improvements</h3>\n<ul><li>Stage screens that use a Stage Designer design are shown by design name and are changed only on this computer.</li><li>Remote timer commands can name the stage timer explicitly.</li></ul>\n<h3>Bug Fixes</h3>\n<ul><li>No user-facing bug fixes in this release.</li></ul>\n<h3>Important Known Limitations</h3>\n<ul><li>Stage messages from remotes still appear on every stage screen.</li><li>Colours, fonts and stage designs can be changed only on this computer.</li><li>DeckLink input audio can still stutter on some Macs. The audio diagnostic from 0.5.0-alpha.2.6 is still available to help find out why.</li><li>Tested with simulated outputs on Apple silicon; older Intel Macs and macOS 12\u201315 are not yet verified.</li><li>Alpha release: rehearse before using it in a service.</li></ul>\n",
       "date": "2026-12-04T17:58:35+00:00"
+    },
+    {
+      "version": "0.5.0-alpha.2.12",
+      "build": 151,
+      "channel": "alpha",
+      "minimumSystemVersion": "12.0",
+      "url": "https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.12-build.151/Axium-Vision-0.5.0-alpha.2.12-151.zip",
+      "length": 41800906,
+      "edSignature": "9KPVPIE4mj+6G7fB1hlKP1K7iWJud0k/GQWesQ5jZAgz0xSwjRI71zrgGNruIUMg1XyPauI2+R7y/zatl8fzAA==",
+      "notesHTML": "<p>Paired remotes now show which Look is on air and what each Look will change.</p>\n<h3>New Features</h3>\n<ul><li>Remotes mark the Look that is on air, exactly as the Vision Looks panel does.</li><li>Each Look on a remote lists what applying it changes, in the same words as on this computer, so an operator can check before tapping it.</li></ul>\n<h3>Improvements</h3>\n<ul><li>Remotes are updated as soon as a Look is made live, edited, added or removed.</li></ul>\n<h3>Bug Fixes</h3>\n<ul><li>No user-facing bug fixes in this release.</li></ul>\n<h3>Important Known Limitations</h3>\n<ul><li>Looks are created and edited only on this computer.</li><li>DeckLink input audio can still stutter on some Macs. The audio diagnostic from 0.5.0-alpha.2.6 is still available to help find out why.</li><li>Tested with simulated outputs on Apple silicon; older Intel Macs and macOS 12\u201315 are not yet verified.</li><li>Alpha release: rehearse before using it in a service.</li></ul>\n",
+      "date": "2026-12-04T18:19:06+00:00"
     }
   ]
 }
