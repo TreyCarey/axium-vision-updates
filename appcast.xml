@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.9</title>
+      <pubDate>Fri, 04 Dec 2026 17:11:04 +0000</pubDate>
+      <sparkle:version>148</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.9</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Paired remotes can now find scripture and put it on screen, and remote updates cost less with many remotes connected.</p>
+<h3>New Features</h3>
+<ul><li>Remotes with scripture permission can browse the installed Bibles by book and chapter, look up a reference such as &quot;John 3:16-18&quot;, and search by keyword.</li><li>A remote can put chosen verses on screen, including verses that are not next to each other, with up to two extra translations shown alongside.</li><li>Scripture taken live from a remote appears in Bible History here, just like scripture you take live yourself.</li><li>Remotes see your recent and saved Bible passages.</li></ul>
+<h3>Improvements</h3>
+<ul><li>With many remotes connected, each change on this computer is prepared once for all remotes that see the same thing, instead of once per remote.</li><li>Fades and transitions are timed to the moment each frame is shown, which should make Clear to Logo fades smoother on older or busy Macs. This still needs confirming on the affected hardware.</li><li>Releases now check the two macOS permissions they need at the start, instead of stopping partway through.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>After the Axium Vision Console was restored to an earlier state, the newer Installation status choice is sent to it again, so session-end details resume only once the Console has it.</li><li>A session that ended before the Console confirmed the newer Installation status choice is never reported with its end details.</li><li>The Installation status question can no longer be answered by pressing Return by accident.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Remote scripture uses the Bibles installed on this computer and keeps their licence and attribution.</li><li>DeckLink input audio can still stutter on some Macs. The audio diagnostic from 0.5.0-alpha.2.6 is still available to help find out why.</li><li>Tested with simulated outputs on Apple silicon; older Intel Macs and macOS 12–15 are not yet verified.</li><li>Alpha release: rehearse before using it in a service.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.9-build.148/Axium-Vision-0.5.0-alpha.2.9-148.zip" length="41513472" type="application/octet-stream" sparkle:edSignature="HHr7zdIWDCP0AKrlaXcGra4C/vbWAK0ZYFTJP0OegaKAVLCZLKpY8g8XosD8Okn8abiMOHhIcCEqyL8nelpgAg=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.8</title>
       <pubDate>Fri, 04 Dec 2026 16:41:37 +0000</pubDate>
       <sparkle:version>147</sparkle:version>
