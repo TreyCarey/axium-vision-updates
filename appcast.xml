@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.11</title>
+      <pubDate>Fri, 04 Dec 2026 17:58:35 +0000</pubDate>
+      <sparkle:version>150</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.11</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Paired remotes can now see and change what each stage screen shows.</p>
+<h3>New Features</h3>
+<ul><li>Remotes list every stage screen with what its standard layout shows: current slide, next slide, section, clock, timer and message.</li><li>A remote with stage message permission, such as a Stage Manager, can turn those items on or off for one stage screen.</li></ul>
+<h3>Improvements</h3>
+<ul><li>Stage screens that use a Stage Designer design are shown by design name and are changed only on this computer.</li><li>Remote timer commands can name the stage timer explicitly.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>No user-facing bug fixes in this release.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Stage messages from remotes still appear on every stage screen.</li><li>Colours, fonts and stage designs can be changed only on this computer.</li><li>DeckLink input audio can still stutter on some Macs. The audio diagnostic from 0.5.0-alpha.2.6 is still available to help find out why.</li><li>Tested with simulated outputs on Apple silicon; older Intel Macs and macOS 12–15 are not yet verified.</li><li>Alpha release: rehearse before using it in a service.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.11-build.150/Axium-Vision-0.5.0-alpha.2.11-150.zip" length="41773222" type="application/octet-stream" sparkle:edSignature="a+8QaRkhK7L+OUnSlpA6u09vCyb2Df9VTYXlhuPbpQrq5E4BuSOPVw3IZ802SoAAYE23gNCOP5dOTBOjiiIBCg=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.10</title>
       <pubDate>Fri, 04 Dec 2026 17:32:25 +0000</pubDate>
       <sparkle:version>149</sparkle:version>

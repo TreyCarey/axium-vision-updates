@@ -274,6 +274,17 @@
       "edSignature": "KQxZhn0s0Kj4ou9yQQR9N9+QzH1db0Rt5BdKGtLrKMDXJifcpAHl8a4pOCmjHFdj1aYs/BYa0eRZCInDVbJUCg==",
       "notesHTML": "<p>Paired remotes can now browse your media and put backgrounds, videos, images and audio on air.</p>\n<h3>New Features</h3>\n<ul><li>Remotes with the media permission can browse the media library by category or collection, search it, and see a poster for each picture or video.</li><li>A remote can play media now, exactly as a double-click in the Media bin does, on its usual layer or on the background or foreground layer you choose.</li><li>Remotes can pause and resume what is playing on the background, foreground and audio layers.</li><li>Remotes see what is on each media layer, with its elapsed and remaining time.</li></ul>\n<h3>Improvements</h3>\n<ul><li>The remote media permission is now called &quot;Show, pause and clear media&quot;. Devices that had it before can now also show and pause media; review your paired devices in Settings \u25b8 Remote Control if that is not what you want.</li><li>Media that is missing on this computer is refused with a clear message instead of being queued.</li></ul>\n<h3>Bug Fixes</h3>\n<ul><li>No user-facing bug fixes in this release.</li></ul>\n<h3>Important Known Limitations</h3>\n<ul><li>Remotes cannot seek within media.</li><li>Posters are at most 320 pixels wide.</li><li>DeckLink input audio can still stutter on some Macs. The audio diagnostic from 0.5.0-alpha.2.6 is still available to help find out why.</li><li>Tested with simulated outputs on Apple silicon; older Intel Macs and macOS 12\u201315 are not yet verified.</li><li>Alpha release: rehearse before using it in a service.</li></ul>\n",
       "date": "2026-12-04T17:32:25+00:00"
+    },
+    {
+      "version": "0.5.0-alpha.2.11",
+      "build": 150,
+      "channel": "alpha",
+      "minimumSystemVersion": "12.0",
+      "url": "https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.11-build.150/Axium-Vision-0.5.0-alpha.2.11-150.zip",
+      "length": 41773222,
+      "edSignature": "a+8QaRkhK7L+OUnSlpA6u09vCyb2Df9VTYXlhuPbpQrq5E4BuSOPVw3IZ802SoAAYE23gNCOP5dOTBOjiiIBCg==",
+      "notesHTML": "<p>Paired remotes can now see and change what each stage screen shows.</p>\n<h3>New Features</h3>\n<ul><li>Remotes list every stage screen with what its standard layout shows: current slide, next slide, section, clock, timer and message.</li><li>A remote with stage message permission, such as a Stage Manager, can turn those items on or off for one stage screen.</li></ul>\n<h3>Improvements</h3>\n<ul><li>Stage screens that use a Stage Designer design are shown by design name and are changed only on this computer.</li><li>Remote timer commands can name the stage timer explicitly.</li></ul>\n<h3>Bug Fixes</h3>\n<ul><li>No user-facing bug fixes in this release.</li></ul>\n<h3>Important Known Limitations</h3>\n<ul><li>Stage messages from remotes still appear on every stage screen.</li><li>Colours, fonts and stage designs can be changed only on this computer.</li><li>DeckLink input audio can still stutter on some Macs. The audio diagnostic from 0.5.0-alpha.2.6 is still available to help find out why.</li><li>Tested with simulated outputs on Apple silicon; older Intel Macs and macOS 12\u201315 are not yet verified.</li><li>Alpha release: rehearse before using it in a service.</li></ul>\n",
+      "date": "2026-12-04T17:58:35+00:00"
     }
   ]
 }
