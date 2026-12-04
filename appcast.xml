@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.8</title>
+      <pubDate>Fri, 04 Dec 2026 16:41:37 +0000</pubDate>
+      <sparkle:version>147</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.8</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Paired remotes can now watch live output previews and browse any presentation without taking it live.</p>
+<h3>New Features</h3>
+<ul><li>Paired remotes, such as the Axium Vision iPad and iPhone app, can show live previews of the outputs they may see: Audience, Broadcast, Stage and others.</li><li>The previews use the pictures Axium Vision already makes for its own screen monitors, so they add no extra drawing work for your outputs.</li><li>A remote can open any service item to look at its slides without changing what you have open or what is on screen.</li><li>Tapping a slide on the remote takes that slide live, just like clicking it here.</li><li>Remotes with service permission can search the song library or list it A–Z, and open a presentation on this computer without taking anything live.</li></ul>
+<h3>Improvements</h3>
+<ul><li>An output whose picture is not changing uses almost no network traffic: the remote is told only when the picture changes.</li><li>A remote&#x27;s previews stop on their own within 10 seconds if the remote goes away.</li><li>If a presentation is edited while a remote is looking at it, the remote is asked to refresh instead of taking the wrong slide.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>No user-facing bug fixes in this release.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Each remote can watch up to 4 outputs at up to 2 pictures per second. Previews are at most 480 pixels wide.</li><li>Previews were measured with six remotes on Apple silicon with simulated outputs: live output timing was unchanged. Older Intel Macs are not yet measured.</li><li>DeckLink input audio can still stutter on some Macs. The audio diagnostic from 0.5.0-alpha.2.6 is still available to help find out why.</li><li>Tested with simulated outputs on Apple silicon; older Intel Macs and macOS 12–15 are not yet verified.</li><li>Alpha release: rehearse before using it in a service.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.8-build.147/Axium-Vision-0.5.0-alpha.2.8-147.zip" length="41386829" type="application/octet-stream" sparkle:edSignature="j6em9p34pUKzzNC1QnOSi7qAfwJFh4w0qK9sjy0egfPNWhTceGTYC23kZkLa7xIslr+exHKrW9R8GTW39CFPAA=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.7</title>
       <pubDate>Fri, 04 Dec 2026 16:18:38 +0000</pubDate>
       <sparkle:version>146</sparkle:version>
