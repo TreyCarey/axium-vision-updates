@@ -296,6 +296,17 @@
       "edSignature": "9KPVPIE4mj+6G7fB1hlKP1K7iWJud0k/GQWesQ5jZAgz0xSwjRI71zrgGNruIUMg1XyPauI2+R7y/zatl8fzAA==",
       "notesHTML": "<p>Paired remotes now show which Look is on air and what each Look will change.</p>\n<h3>New Features</h3>\n<ul><li>Remotes mark the Look that is on air, exactly as the Vision Looks panel does.</li><li>Each Look on a remote lists what applying it changes, in the same words as on this computer, so an operator can check before tapping it.</li></ul>\n<h3>Improvements</h3>\n<ul><li>Remotes are updated as soon as a Look is made live, edited, added or removed.</li></ul>\n<h3>Bug Fixes</h3>\n<ul><li>No user-facing bug fixes in this release.</li></ul>\n<h3>Important Known Limitations</h3>\n<ul><li>Looks are created and edited only on this computer.</li><li>DeckLink input audio can still stutter on some Macs. The audio diagnostic from 0.5.0-alpha.2.6 is still available to help find out why.</li><li>Tested with simulated outputs on Apple silicon; older Intel Macs and macOS 12\u201315 are not yet verified.</li><li>Alpha release: rehearse before using it in a service.</li></ul>\n",
       "date": "2026-12-04T18:19:06+00:00"
+    },
+    {
+      "version": "0.5.0-alpha.2.13",
+      "build": 152,
+      "channel": "alpha",
+      "minimumSystemVersion": "12.0",
+      "url": "https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.13-build.152/Axium-Vision-0.5.0-alpha.2.13-152.zip",
+      "length": 41926358,
+      "edSignature": "Auny+VP0WNhRPwGcV/decY5c7YhMw2PJsm0cLFvpLwnQB+DV5fGme7U2AjNzHhfWNUA7/+4gTD0YbP9pqQ9pDg==",
+      "notesHTML": "<p>The slide that Next will take is now marked, previews show what each SDI output is sending as audio, and drag handles show grab cursors.</p>\n<h3>New Features</h3>\n<ul><li>The slide that Next will take has a thin amber outline and a NEXT tag, also across arrangements, service items and Continuous Playlist.</li><li>View \u25b8 Show Next Slide Indicator turns the next-slide outline off.</li><li>Previews of DeckLink outputs show an audio meter for what that output sends, with peak hold and a clip lamp.</li><li>An output meter says Muted, Silent or Not routed when there is nothing to show. Meters never appear on an output.</li><li>View \u25b8 Show Audio Meters on Previews turns the output meters off.</li><li>The pointer turns into an open hand over drag handles and a closed hand while you drag rows, arrangement chips and screen regions.</li></ul>\n<h3>Improvements</h3>\n<ul><li>Slide text is drawn the same way on this computer and on iPhone and iPad, so remote thumbnails match the output exactly.</li><li>A remote device that sends a request too slowly is disconnected after 10 seconds, so a misbehaving device on the network can no longer use up the connections paired remotes need.</li></ul>\n<h3>Bug Fixes</h3>\n<ul><li>No user-facing bug fixes in this release.</li></ul>\n<h3>Important Known Limitations</h3>\n<ul><li>Output audio meters cover DeckLink embedded SDI audio. Displays and other outputs carry no audio of their own and show no meter.</li><li>DeckLink input audio can still stutter on some Macs. The audio diagnostic from 0.5.0-alpha.2.6 is still available to help find out why.</li><li>Tested with simulated outputs on Apple silicon; older Intel Macs and macOS 12\u201315 are not yet verified.</li><li>Alpha release: rehearse before using it in a service.</li></ul>\n",
+      "date": "2026-12-06T20:50:47+00:00"
     }
   ]
 }
