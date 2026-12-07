@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.15</title>
+      <pubDate>Mon, 07 Dec 2026 04:08:45 +0000</pubDate>
+      <sparkle:version>154</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.15</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>The Go to Next Timer is redesigned: one simple setting per slide that waits for videos to finish and can loop a presentation, so mixed image and video announcements run on their own.</p>
+<h3>New Features</h3>
+<ul><li>Go to Next Timer has one behavior and a compact layout: an on/off switch, an Advance after time in seconds, and Loop to Beginning.</li><li>Image and text slides start the countdown as soon as they go live. Slides with a video play the video in full, then start the countdown.</li><li>When the countdown ends, the next slide is shown. With Loop to Beginning, the presentation goes back to its first slide in the current arrangement, so a presentation of images and videos can loop continuously.</li><li>The same timer is in the slide&#x27;s right-click menu in Show and on the Slide page in Edit.</li></ul>
+<h3>Improvements</h3>
+<ul><li>A slide reached by the timer starts its own media and actions, just as if you had clicked it.</li><li>Pressing Next or Previous, clicking another slide, clearing, or opening another presentation always cancels the countdown, including from a remote. A countdown never moves newer content.</li><li>Pausing a video delays its countdown until the video has finished. Pausing auto-advance keeps the remaining time.</li><li>Media audio keeps a longer buffer, so a brief slowdown of the Mac is less likely to cause an audio dropout.</li><li>Output previews are prepared away from live output timing.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>A video on a slide reached by auto-advance now plays. Previously only a click started it.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Timer settings from earlier versions keep working exactly as before. Where the new timer would behave differently, the timer settings show a note, and nothing changes until you change the timer.</li><li>On a very heavily loaded Mac, media audio can still drop out briefly. This is being investigated.</li><li>DeckLink input audio can still stutter on some Macs. The audio diagnostic from 0.5.0-alpha.2.6 is still available to help find out why.</li><li>Tested with simulated outputs on Apple silicon; older Intel Macs and macOS 12–15 are not yet verified.</li><li>Alpha release: rehearse before using it in a service.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.15-build.154/Axium-Vision-0.5.0-alpha.2.15-154.zip" length="42096951" type="application/octet-stream" sparkle:edSignature="rz71uHSqkYKxzDtsAnjeraMMm6hsZnt8JE8O8RUaXFyz7XKG9bAprYJ5ctgSHtfxDncxzEQu0J58CcVQyWOXDw=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.14</title>
       <pubDate>Mon, 07 Dec 2026 02:05:09 +0000</pubDate>
       <sparkle:version>153</sparkle:version>
