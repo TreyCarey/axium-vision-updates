@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.16</title>
+      <pubDate>Mon, 07 Dec 2026 18:56:02 +0000</pubDate>
+      <sparkle:version>155</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.16</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Refinements from live use: a countdown bar on the live slide, a simpler Go to Next Timer, and audio meters on every output preview.</p>
+<h3>New Features</h3>
+<ul><li>During a Go to Next Timer countdown, a thin white bar grows along the bottom of the live slide&#x27;s thumbnail and reaches the right edge as the next slide is shown.</li><li>The bar disappears when another slide is shown or the countdown is cancelled. On video slides it starts after the video finishes. It is never shown on an output.</li><li>New Remove Go to Next Timer item in the slide&#x27;s right-click menu, below Go to Next Timer…, on slides that have a timer.</li><li>Removing a timer cancels a countdown already running on the live slide at once, and can be undone.</li></ul>
+<h3>Improvements</h3>
+<ul><li>The Go to Next Timer box no longer has an on/off switch. Pressing Done sets the timer up and turns it on. Cancel or closing the box never turns a timer on. Existing timers keep their settings and behavior.</li><li>With Show Audio Meters on, every output preview shows its normal audio meters. An output with no audio routed to it, or that is muted or silent, shows the meters at rest instead of a &quot;Not routed&quot; box.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>The countdown bar follows the live slide in arrangements, in repeated sections, in Continuous Playlist, and when a slide is changed from a remote.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Dragging to reorder items in the Library and Playlist lists is still being investigated and is not fixed in this release.</li><li>In the Edit page&#x27;s slide inspector, the Go to Next Timer keeps its on/off switch, because that page has no slide menu to remove a timer from.</li><li>Pausing auto-advance hides the countdown bar until it resumes. Clicking the slide that is already live keeps its countdown running, as before.</li><li>On a very heavily loaded Mac, media audio can still drop out briefly. This is being investigated.</li><li>DeckLink input audio can still stutter on some Macs.</li><li>Tested with simulated outputs on Apple silicon; older Intel Macs and macOS 12–15 are not yet verified.</li><li>Alpha release: rehearse before using it in a service.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.16-build.155/Axium-Vision-0.5.0-alpha.2.16-155.zip" length="42850861" type="application/octet-stream" sparkle:edSignature="7HsJmiKJi/Xv6nkXFixb57fv3zslRtDB6GMpLxPzXnZzXfPIJYiv9LBTSu0DY21lnW6M6L6xO1p6LFwT0J93Cg=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.15</title>
       <pubDate>Mon, 07 Dec 2026 04:08:45 +0000</pubDate>
       <sparkle:version>154</sparkle:version>
