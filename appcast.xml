@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.17</title>
+      <pubDate>Mon, 07 Dec 2026 19:51:50 +0000</pubDate>
+      <sparkle:version>156</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.17</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Follow-up refinements: clearing now always stops a Go to Next Timer, the countdown bar sits along the bottom of the whole preview, taller audio meters, and a drag recorder for the reordering problem.</p>
+<h3>New Features</h3>
+<ul><li>Help ▸ Record Drag Diagnostics records each step of a drag in the Library and Playlist list to a local log file. It is off by default and records no song or service names.</li><li>Help ▸ Show Drag Diagnostics Log shows the log in Finder.</li></ul>
+<h3>Improvements</h3>
+<ul><li>The countdown bar now runs along the bottom inside edge of the whole slide preview, just above the slide number, for every aspect ratio.</li><li>The bar ends at the inside edge of the red live outline. The outline is drawn above the bar and is never interrupted.</li><li>Audio meters on the output previews are about three times taller and scale with the preview. They stay narrow, at the bottom right.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Clearing the media of a slide that only plays media (Clear Media, Clear Background or Clear Audio) now ends that slide&#x27;s Go to Next Timer at once. The next slide no longer goes live by itself.</li><li>This applies to the toolbar, keyboard shortcuts, Remote Control and stopping audio. Clearing a layer the countdown does not depend on leaves it running.</li><li>Clear Slide, Clear All and Clear to Logo keep cancelling a countdown at once. A cancelled countdown starts again only when a slide is taken.</li><li>A video cleared before it finishes never starts the countdown that was waiting for it.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Dragging to reorder items in the Library and Playlist lists is still not fixed. Record Drag Diagnostics helps find the cause with a real mouse.</li><li>In the Edit page&#x27;s slide inspector, the Go to Next Timer keeps its on/off switch.</li><li>Pausing auto-advance hides the countdown bar until it resumes.</li><li>On a very heavily loaded Mac, media audio can still drop out briefly. This is being investigated.</li><li>DeckLink input audio can still stutter on some Macs.</li><li>Tested with simulated outputs on Apple silicon; older Intel Macs and macOS 12–15 are not yet verified.</li><li>Alpha release: rehearse before using it in a service.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.17-build.156/Axium-Vision-0.5.0-alpha.2.17-156.zip" length="43383517" type="application/octet-stream" sparkle:edSignature="zC++wvq7UvBVzJd8u7wylRKAQcspouU4nh8xnCNxKqWJExIY3Q+thVtuhRwnwm0VAbPZ8YmIxy+3ZA6NEfJjDQ=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.16</title>
       <pubDate>Mon, 07 Dec 2026 18:56:02 +0000</pubDate>
       <sparkle:version>155</sparkle:version>
