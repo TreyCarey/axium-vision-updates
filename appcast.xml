@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.14</title>
+      <pubDate>Mon, 07 Dec 2026 02:05:09 +0000</pubDate>
+      <sparkle:version>153</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.14</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Problem reports are always reviewed before they are sent, connecting to Axium Vision Console handles a busy service gracefully, and one slow media file can no longer silence other audio.</p>
+<h3>New Features</h3>
+<ul><li>Help ▸ Report a Problem… always shows the complete report, including any technical diagnostics, before anything is sent. Only Send Report in that review sends it.</li><li>Changing a problem report after reviewing it asks you to review it again.</li></ul>
+<h3>Improvements</h3>
+<ul><li>If Axium Vision Console is briefly unavailable while you connect this Mac, the enrollment sheet shows how long to wait and counts down. Your enrollment code stays entered and is not used up.</li><li>A crash report too large for Axium Vision Console is sent again in a smaller form that keeps the details needed to find the cause. If it is still too large, the Mac records that it could not be sent instead of retrying forever.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Starting a media file that is slow to open, for example on a very busy Mac, no longer silences audio that is already playing from other media.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>On a very heavily loaded Mac, media audio can still drop out briefly while the computer is busy with other work. This is being investigated.</li><li>DeckLink input audio can still stutter on some Macs. The audio diagnostic from 0.5.0-alpha.2.6 is still available to help find out why.</li><li>Tested with simulated outputs on Apple silicon; older Intel Macs and macOS 12–15 are not yet verified.</li><li>Alpha release: rehearse before using it in a service.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.14-build.153/Axium-Vision-0.5.0-alpha.2.14-153.zip" length="41962396" type="application/octet-stream" sparkle:edSignature="M/Y9V0wftohNKjOwOQw8fRFrv6Ziae5TRAx4zJ3usgafYCdSuAWoIFsjRkqK8G5L0e1Tot46JF0S+ybOacGzDg=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.13</title>
       <pubDate>Sun, 06 Dec 2026 20:50:47 +0000</pubDate>
       <sparkle:version>152</sparkle:version>
