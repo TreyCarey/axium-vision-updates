@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.21</title>
+      <pubDate>Tue, 08 Dec 2026 07:21:31 +0000</pubDate>
+      <sparkle:version>161</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.21</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Scripture Detection: Axium Vision can listen to the speaker and bring up the passages they read.</p>
+<h3>New Features</h3>
+<ul><li>Scripture Detection in the Bible workspace: choose Off, Suggest or Automatic. Suggest shows each reference the speaker reads out, with Go Live, Show and Dismiss.</li><li>Automatic takes complete references (book, chapter and verse) live without asking, after you confirm it. Chapters and “next verse” stay suggestions.</li><li>Settings ▸ Scripture Detection: choose the audio input and channel (for example a console feed or Dante Virtual Soundcard), the spoken language (English or Spanish) and a recognition model.</li><li>Recognition models are optional downloads with progress, a fingerprint check, storage information and Remove.</li><li>Check This Mac measures how quickly this Mac recognises speech beside your live outputs, and decides whether Automatic can be used here.</li></ul>
+<h3>Improvements</h3>
+<ul><li>Recognition runs entirely on the Mac, in a separate low-priority process. Nothing is recorded, kept or sent anywhere, including Axium Vision Console.</li><li>Passages come from your installed Bible with the Bible workspace&#x27;s translation, format, theme and outputs.</li><li>Taking, clearing or changing anything on the main output yourself always wins over a late detection, and the same reference is not shown again for 90 seconds.</li><li>The microphone permission is asked for only when you turn listening on. Speech Recognition permission is never needed.</li><li>The audio input is only listened to and never sent to an output, so it cannot cause monitoring or feedback.</li><li>The release script checks the release notes first, before any build or signing work.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>None in this release.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Recognition was measured with synthetic voices and added noise on Apple silicon. Real sermons, accents and room sound are not yet measured.</li><li>Older Intel Macs have not run Scripture Detection yet: run Check This Mac there before relying on it.</li><li>On a very heavily loaded Mac, media audio can still drop out briefly. This is being investigated.</li><li>DeckLink input audio can still stutter on some Macs.</li><li>Alpha release: rehearse before using it in a service.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.21-build.161/Axium-Vision-0.5.0-alpha.2.21-161.zip" length="46539922" type="application/octet-stream" sparkle:edSignature="cQMUPxlki3pTYv5Bd1C4ASTRnaVam7+EoKO0YpaILHgyXfKiu/+LUZlSfD0fSlDUByGlualKeyurgkET0DTeBA=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.20</title>
       <pubDate>Tue, 08 Dec 2026 06:04:52 +0000</pubDate>
       <sparkle:version>159</sparkle:version>
