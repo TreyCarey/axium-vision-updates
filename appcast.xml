@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.23</title>
+      <pubDate>Tue, 08 Dec 2026 23:37:57 +0000</pubDate>
+      <sparkle:version>163</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.23</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Freeze any output on its current picture while the show continues behind it.</p>
+<h3>New Features</h3>
+<ul><li>Right-click an output preview and choose Freeze Output to hold that output on the exact picture it is showing.</li><li>Each output freezes on its own, so you can freeze Audience while Stage keeps following the lyrics.</li><li>Slides, media, timers, transitions, Looks, Linked Graphics and Stage keep running underneath. Audio is not affected.</li><li>A frozen output shows a snowflake and FROZEN above its preview. Click FROZEN, or choose Unfreeze Output, to show what is live now.</li><li>Remote devices can see which outputs are frozen. Freezing from a remote needs the new Freeze and unfreeze outputs permission; viewing an output never allows it.</li></ul>
+<h3>Improvements</h3>
+<ul><li>Every connection of a frozen output, including Separate Key/Fill, shows the same held picture, so fill and key stay matched.</li><li>The output preview, and live previews on remote devices, show the frozen picture the audience sees.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>No bug fixes in this release.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Clear All releases every freeze and clears as usual. Turning an output off, or changing its resolution or connections, releases its freeze.</li><li>A freeze is never restored after Axium Vision restarts or recovers.</li><li>Output Freeze was tested with simulated outputs; projectors, displays and SDI cards are not yet verified.</li><li>On a very heavily loaded Mac, media audio can still drop out briefly. This is being investigated.</li><li>DeckLink input audio can still stutter on some Macs.</li><li>Alpha release: rehearse before using it in a service.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.23-build.163/Axium-Vision-0.5.0-alpha.2.23-163.zip" length="46704559" type="application/octet-stream" sparkle:edSignature="BjI8IEZBJ3+TdXNlpvIXCG/xuBg1dpSnncXtyjT8kjc26+sQm5/cCrXYSu5iuelwUdDWVtOXpUYX1RTov3idCA=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.22</title>
       <pubDate>Tue, 08 Dec 2026 22:47:07 +0000</pubDate>
       <sparkle:version>162</sparkle:version>
