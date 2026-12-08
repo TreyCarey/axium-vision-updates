@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.20</title>
+      <pubDate>Tue, 08 Dec 2026 06:04:52 +0000</pubDate>
+      <sparkle:version>159</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.20</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Show packages now carry media names, tags and collections between Macs and iPads.</p>
+<h3>New Features</h3>
+<ul><li>Media imported from a show package keeps the name, tags and collections it had on the other device.</li></ul>
+<h3>Improvements</h3>
+<ul><li>Tags and collections are matched regardless of capital letters, accents or extra spaces, so “worship backgrounds” joins your existing “Worship Backgrounds” instead of creating a second collection.</li><li>Media you already have only gains tags and collections it was missing. Its name and playback settings stay as they are here, and nothing is removed.</li><li>The same media file is never stored twice, and importing the same package again changes nothing.</li><li>The import summary lists media that gain tags or collections and any new collections, before anything is written.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Red Live Now outline, amber Next Slide indicator and drag-to-reorder are confirmed working on real hardware.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Screens that the package mentions but this Mac doesn&#x27;t have are listed; map them in Screens.</li><li>On a very heavily loaded Mac, media audio can still drop out briefly. This is being investigated.</li><li>DeckLink input audio can still stutter on some Macs.</li><li>Tested with simulated outputs on Apple silicon; older Intel Macs and macOS 12–15 are not yet verified.</li><li>Alpha release: rehearse before using it in a service.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.20-build.159/Axium-Vision-0.5.0-alpha.2.20-159.zip" length="43920350" type="application/octet-stream" sparkle:edSignature="Bl59r4WZn+HcoLRsCCLfZDqkXcj5VGsn+bxAW2AjsMx87NPCaZ2pnRfNUHe1tMiHHoRpVevlPZZfyzdKeOqdCA=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.19</title>
       <pubDate>Tue, 08 Dec 2026 03:15:10 +0000</pubDate>
       <sparkle:version>158</sparkle:version>
