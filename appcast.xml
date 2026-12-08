@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.19</title>
+      <pubDate>Tue, 08 Dec 2026 03:15:10 +0000</pubDate>
+      <sparkle:version>158</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.19</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Show packages: move presentations and service playlists between Macs and iPads, and decide what happens when both copies changed.</p>
+<h3>New Features</h3>
+<ul><li>Library ▸ Add (+) ▸ Import Show Package… imports a .axvshow package made on a Mac or an iPad.</li><li>Right-click a service playlist or one or more presentations and choose Export Show Package… to save them, with their themes and media, as a .axvshow package. Screen hardware settings are not included.</li><li>If a presentation changed both here and in the package, a short dialog shows both versions and offers Keep Both (the default), Keep Existing or Use Imported Version.</li><li>Keep Both adds the other copy as “Name (imported)”.</li></ul>
+<h3>Improvements</h3>
+<ul><li>An import never chooses a version just because its date is newer. New presentations are added, identical ones are skipped, a copy changed only on the other device updates this one, and a copy changed only here is kept.</li><li>A presentation that is live is never replaced by an import, and the live output never changes. Use Imported Version is unavailable for it; Keep Both still works.</li><li>Before anything is written, the library is backed up and you see a summary to confirm. Cancel at any step leaves the library unchanged.</li><li>Media in a package is copied into the media library and checked against its fingerprint.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Fixed an occasional crash in the automated tests that read the Engine&#x27;s state while it was changing.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Imported media gets its name from the file; tags and collections from the other device are not carried over yet.</li><li>Screens that the package mentions but this Mac doesn&#x27;t have are listed; map them in Screens.</li><li>Dragging to reorder lists still needs confirmation with a physical mouse.</li><li>On a very heavily loaded Mac, media audio can still drop out briefly. This is being investigated.</li><li>DeckLink input audio can still stutter on some Macs.</li><li>Tested with simulated outputs on Apple silicon; older Intel Macs and macOS 12–15 are not yet verified.</li><li>Alpha release: rehearse before using it in a service.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.19-build.158/Axium-Vision-0.5.0-alpha.2.19-158.zip" length="43856911" type="application/octet-stream" sparkle:edSignature="7kCOuPkzgMT7A2iOO7HnEtK4oCKg9WOQsWFtygW0etf7EEyiwOTY1VLFgwDThz6L5SBReqSmKAtxn4dL2qhCBw=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.18</title>
       <pubDate>Tue, 08 Dec 2026 02:12:07 +0000</pubDate>
       <sparkle:version>157</sparkle:version>
