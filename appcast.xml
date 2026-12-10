@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.25</title>
+      <pubDate>Thu, 10 Dec 2026 21:03:14 +0000</pubDate>
+      <sparkle:version>165</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.25</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>A cleaner Audio settings page, and Scripture Detection that prepares itself.</p>
+<h3>New Features</h3>
+<ul><li>Scripture Detection is now set up in Settings ▸ Audio: choose the speaker&#x27;s input and channel (including Dante Virtual Soundcard), watch its level, and see whether it is ready.</li><li>Scripture Detection chooses, downloads, checks and keeps the best recognition model for your Mac. There is nothing to pick or install. Downloads resume after an interruption, wait while you are offline, and stop when free storage is low.</li></ul>
+<h3>Improvements</h3>
+<ul><li>Audio settings show buses and routing first, one aligned row per bus: name, level meter, gain, mute, then each destination and its channels.</li><li>Destination menus are grouped by hardware, with DeckLink connectors in numerical order and short names. Channels, sample rate and connection type appear as tooltips.</li><li>Blackmagic Desktop Video audio devices are listed in their own group, separate from the audio embedded with the picture Axium Vision sends.</li><li>The list of available audio devices is now a collapsed section at the end of the page.</li><li>The page fits the window at any size without scrolling sideways.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>No bug fixes in this release.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>The new Audio settings and automatic model handling were tested with simulated SDI cards and virtual audio; real DeckLink, HDMI and Desktop Video devices are not yet verified.</li><li>Automatic model handling has not yet been measured on older Intel Macs.</li><li>The input level meter needs Microphone access, which is asked for only when you request it or turn listening on.</li><li>DeckLink input audio can still stutter on some Macs.</li><li>Alpha release: rehearse before using it in a service.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.25-build.165/Axium-Vision-0.5.0-alpha.2.25-165.zip" length="47005163" type="application/octet-stream" sparkle:edSignature="zQCHOfQHJX0efNm1s9cXI2BT8yTc9k9ZMMsPcNAu3VwgjO3PyJsVJ3HlSIvNvjxyESbnUcW/VSZ4vle7fGcfAw=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.24</title>
       <pubDate>Thu, 10 Dec 2026 20:05:11 +0000</pubDate>
       <sparkle:version>164</sparkle:version>
