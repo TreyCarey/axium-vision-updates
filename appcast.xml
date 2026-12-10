@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.24</title>
+      <pubDate>Thu, 10 Dec 2026 20:05:11 +0000</pubDate>
+      <sparkle:version>164</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.24</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Output audio meters now follow video, audio and live inputs, and Bible display choices are remembered.</p>
+<h3>New Features</h3>
+<ul><li>No new features in this release.</li></ul>
+<h3>Improvements</h3>
+<ul><li>An output preview&#x27;s meters also count audio sent to that output&#x27;s Blackmagic Desktop Video audio device, or to a display&#x27;s own HDMI or DisplayPort audio.</li><li>Outputs that carry no audio show inactive meters without any text.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Output preview meters stayed empty while a video played. They now show the audio each output actually carries, after bus level and mute, for video audio, audio files and live inputs.</li><li>A DeckLink output with embedded audio left at its default was treated as having no audio for metering.</li><li>Verse Numbers, Show Translation, verses per slide and the Bible theme were reset when Axium Vision restarted. They are now remembered.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Meters were tested with simulated SDI outputs and virtual audio; real SDI, HDMI and Desktop Video audio devices are not yet verified.</li><li>Output Freeze is not yet verified on projectors, displays and SDI cards.</li><li>DeckLink input audio can still stutter on some Macs.</li><li>Alpha release: rehearse before using it in a service.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.24-build.164/Axium-Vision-0.5.0-alpha.2.24-164.zip" length="46794359" type="application/octet-stream" sparkle:edSignature="UJHvMwIJZvOogUnd585PfOwXecNOD9OQ8xTdTR++PxhOOwGhiPPxP1hm0XLPnVBVJzdOE/04Jr+Ty7XyKB+1AQ=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.23</title>
       <pubDate>Tue, 08 Dec 2026 23:37:57 +0000</pubDate>
       <sparkle:version>163</sparkle:version>
