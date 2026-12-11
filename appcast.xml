@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.28</title>
+      <pubDate>Fri, 11 Dec 2026 05:25:04 +0000</pubDate>
+      <sparkle:version>168</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.28</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Slides can now send MIDI when they go live, with a MIDI page in Settings.</p>
+<h3>New Features</h3>
+<ul><li>Slide Actions can send MIDI. Right-click a slide ▸ Add Action ▸ MIDI to send Note On, Note Off, Control Change, Program Change or SysEx when the slide is taken live.</li><li>Each MIDI action has a destination, channel, values and an optional delay. Test Command sends it without taking the slide live.</li><li>A slide can have several MIDI actions; edit, duplicate, reorder, test or remove each from the slide&#x27;s Add Action menu or the slide editor.</li><li>Slides with MIDI show a small piano-keys badge on their thumbnails.</li><li>Settings ▸ MIDI lists physical, virtual and network destinations with their status, turns MIDI output on or off, and has a command monitor.</li></ul>
+<h3>Improvements</h3>
+<ul><li>MIDI runs when you take a slide, click the live slide again, when Go to Next Timer advances, and when a remote takes a slide. It never runs while browsing, selecting, editing, freezing or reconnecting.</li><li>A delayed MIDI action is dropped if its slide is replaced or cleared before the delay ends.</li><li>Presentations remember MIDI destinations by name. On another Mac, Settings ▸ MIDI lets you choose which destination each name means there.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>A remote taking a slide of a presentation that was loaded but not live now runs the slide&#x27;s media and actions like a click.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>MIDI was tested with a virtual destination only; physical interfaces, network MIDI, Intel Macs and macOS Monterey are not yet verified.</li><li>A disconnected destination is skipped (the slide still goes live); commands are not queued for later.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.28-build.168/Axium-Vision-0.5.0-alpha.2.28-168.zip" length="47813875" type="application/octet-stream" sparkle:edSignature="8RpbyLdptLIEzJvCqbIftshalpUTSkVLMExD/huyDE1sIMt6hmFYh7x6tVR+E+lqEOs+0cOf6yKPzwUCw1Q5Cg=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.27</title>
       <pubDate>Fri, 11 Dec 2026 03:00:18 +0000</pubDate>
       <sparkle:version>167</sparkle:version>
