@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.29</title>
+      <pubDate>Fri, 11 Dec 2026 10:39:51 +0000</pubDate>
+      <sparkle:version>169</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.29</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Cleaner audio: no more intermittent clicks during playback, and gap-free SDI embedded audio.</p>
+<h3>New Features</h3>
+<ul><li>Audio diagnostics: the Engine keeps local counters for audio timing and output callbacks; the BUG-007 audio trace now also records DeckLink input callback timing.</li></ul>
+<h3>Improvements</h3>
+<ul><li>Audio follows the media clock by adjusting its speed very slightly instead of dropping, repeating or inserting samples, so output-device clock drift is inaudible.</li><li>Live input audio (DeckLink, capture devices) also follows clock drift by a tiny speed change instead of skipping or repeating samples, which could tick faintly on steady tones.</li><li>A loop of audio whose sample rate differs from the output device now joins seamlessly at every repeat.</li><li>DeckLink inputs hand their audio over before processing the video frame.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Fixed intermittent clicks throughout audio playback, caused by tiny gaps of silence inserted when the output device&#x27;s clock ran slightly slow.</li><li>Fixed short gaps in SDI embedded audio when a DeckLink output skipped a video frame.</li><li>Fixed a short silence where a looping audio file starts again, and re-aligning audio after a timing jump now crossfades instead of cutting.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>The fixes were verified with simulated devices and the running app&#x27;s virtual output; physical speakers, interfaces and DeckLink cards still need a listening check.</li><li>BUG-007 (DeckLink capture audio on an older Intel iMac) is not confirmed fixed; it needs a new audio trace on that Mac.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.29-build.169/Axium-Vision-0.5.0-alpha.2.29-169.zip" length="47892506" type="application/octet-stream" sparkle:edSignature="bp2bQ5RfARVutKI9lWfeKrFNUCGquLVGjcuP6triFnHnFx/tlzWxtWjpHnihl3VjKkyE+wNOfi5kK0514d23Cw=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.28</title>
       <pubDate>Fri, 11 Dec 2026 05:25:04 +0000</pubDate>
       <sparkle:version>168</sparkle:version>
