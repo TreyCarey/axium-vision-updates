@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.35</title>
+      <pubDate>Sat, 12 Dec 2026 09:38:32 +0000</pubDate>
+      <sparkle:version>175</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.35</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Text scaling None keeps your exact font size, and the Bilingual Boxed Lyrics theme is redrawn to its intended look.</p>
+<h3>New Features</h3>
+<ul><li>Text scaling &quot;Fixed Size&quot; is now called None. With None, text is always drawn at exactly the size you set, even when it overflows its box.</li></ul>
+<h3>Improvements</h3>
+<ul><li>Bilingual Boxed Lyrics: larger English lines on separate white bands with a visible gap, a smaller white second-language line on a dark band, and a clear gap between the two languages.</li><li>Bilingual Boxed Lyrics has its own layout for 1920 × 540 screens, so text there is the same size as on 1920 × 1080 instead of half the size in full-width bands.</li><li>Changing the font or size of only the English box of a bilingual theme in the slide editor now keeps the slide following its theme.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Fixed text with scaling None shrinking to fit its box: 110 px and 900 px used to look almost the same, with a &quot;shrunk below its minimum&quot; warning.</li><li>Fixed linked per-line text backgrounds overlapping each other when one box&#x27;s text was smaller, which merged a bilingual theme&#x27;s English bands and ran them into the second-language band.</li><li>Fixed stacked text boxes with per-line backgrounds leaving extra space between them.</li><li>Fixed an occasional jump in audio shortly after it started playing, when the file took a moment to open.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Only Scale to Fit and Uniform Fit resize text. Text with scaling None that does not fit is drawn past its box and reported, never shrunk.</li><li>The Text Inspector redesign is still in progress and comes in a later Alpha.</li><li>SDI audio at 25, 24 and 23.98 fps was verified with a simulated DeckLink card; a physical card still needs a listening check.</li><li>BUG-007 (DeckLink capture audio on an older Intel iMac) is not confirmed fixed; it needs a new audio trace on that Mac.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.35-build.175/Axium-Vision-0.5.0-alpha.2.35-175.zip" length="48558151" type="application/octet-stream" sparkle:edSignature="9u3xEduA8N1FuTxTdUOX+coiiI8Kf06j/IWGMRAVU0HFks98fNmRagpKAm//jr8WqeWQ5wLIB5wEx2nAdaysBA=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.34</title>
       <pubDate>Sat, 12 Dec 2026 08:24:32 +0000</pubDate>
       <sparkle:version>174</sparkle:version>
