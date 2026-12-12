@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.39</title>
+      <pubDate>Sat, 12 Dec 2026 23:05:02 +0000</pubDate>
+      <sparkle:version>179</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.39</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Quick Edit stays open while you run slides, bilingual themes sort English and Spanish automatically, and the Text Inspector, Theme Editor and Stage Editor are redesigned.</p>
+<h3>New Features</h3>
+<ul><li>Quick Edit no longer blocks the show: click other slides, use Previous/Next or Page Up/Down, or switch presentations while it is open. It stays on the slide you opened and closes only when you click Done.</li><li>Applying a theme with English and Spanish lyric boxes now sorts each slide&#x27;s English and Spanish lines into their boxes, including in existing presentations. Edit ▸ Undo puts them back.</li><li>A More button (…) beside Bible in the toolbar opens the Stage Editor or the Theme Editor directly.</li><li>Theme Editor: themes are shown as large rendered thumbnails on the left, above the object list. Click one to edit it; New, Duplicate and Manage are at the top.</li><li>Stage Editor: stage layouts are shown as large rendered thumbnails above the object list, and the layout&#x27;s name, background, canvas and screens are in the inspector when nothing is selected.</li></ul>
+<h3>Improvements</h3>
+<ul><li>Text Inspector redesign: full-width tabs, large Copy Style and Paste Style buttons, a full-width font menu with weight and size beneath, and aligned labels.</li><li>Text Inspector: horizontal and vertical alignment each have their own full-width control, and thin dividers replace the section headings.</li><li>Text Inspector: Stroke, Shadow, Background, List and Linked Text are checkboxes whose options appear only when switched on. Drag the inspector edge to make it wider.</li><li>Theme and Stage Editors use three columns like the Slide Editor: a floating toolbar above a large canvas, with zoom, and column widths you can drag.</li><li>The Theme and Stage Editors reopen the theme or layout you edited last. When there are no stage layouts, the Stage Editor starts from a template.</li><li>Quick Edit&#x27;s Revert button puts back the slide&#x27;s original words without closing.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Quick Edit could not be used during a live service because it held slide changes; slide clicks and Previous/Next now work while it is open.</li><li>Mixed English and Spanish slides showed both languages in the primary box of a bilingual theme. They now show each language in its own box, and an unused language box stays empty.</li><li>Opening a slide whose languages were sorted by a bilingual theme no longer counts as an edit.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Bilingual sorting covers English and Spanish only. Explicit translations and songs set to another primary language are never changed. Lines that could be either language stay with the lines around them.</li><li>Scrolling text is not available yet. SDI output and DeckLink audio stutter on hardware (BUG-007) are still under investigation. Audio and output behaviour has not been rechecked on the production hardware in this build.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.39-build.179/Axium-Vision-0.5.0-alpha.2.39-179.zip" length="49342441" type="application/octet-stream" sparkle:edSignature="rbTukJ0P7/NiuiRhSGhoeISz8dAxcX8Mwwlgow5QUYql1bh8IRQlIzCUIZ+aI9asD3ESwUB4S9dlUafPx0rdCw=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.38</title>
       <pubDate>Sat, 12 Dec 2026 20:27:51 +0000</pubDate>
       <sparkle:version>178</sparkle:version>
