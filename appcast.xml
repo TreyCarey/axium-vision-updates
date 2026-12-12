@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.36</title>
+      <pubDate>Sat, 12 Dec 2026 10:18:59 +0000</pubDate>
+      <sparkle:version>176</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.36</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>The slide editor&#x27;s Text inspector is reorganised into compact sections, with new Capitalization and List options.</p>
+<h3>New Features</h3>
+<ul><li>Capitalization: As Typed, ALL CAPS, all lowercase and Title Case. Only how the text is shown changes; the words you typed are kept.</li><li>List: Bullets or Numbers in front of each line of a text box.</li></ul>
+<h3>Improvements</h3>
+<ul><li>The Text inspector is reorganised: Copy Style and Paste Style at the top, then Font, Scaling (with Line Transform), Alignment, Stroke, Shadow, Background, List and Linked Text.</li><li>Horizontal and vertical alignment share one compact row; line and character spacing are under a Spacing disclosure.</li><li>Stroke, Shadow and Background show their settings only when turned on. Sections you collapse stay collapsed.</li><li>Background offers Lines Only, Text Block or Entire Box, sized to Fit Text, a Fixed Width or Full Width. Padding, corner radius, border and matched sizing are under More.</li><li>Outline is now called Stroke, matching common presentation software.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>No separate bug fixes in this release; see 0.5.0-alpha.2.35 for the latest text rendering and audio fixes.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Scrolling text is not available yet.</li><li>Only Scale to Fit and Uniform Fit resize text; None keeps the exact size even when the text overflows.</li><li>SDI output and DeckLink audio stutter on hardware (BUG-007) are still under investigation.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.36-build.176/Axium-Vision-0.5.0-alpha.2.36-176.zip" length="48611253" type="application/octet-stream" sparkle:edSignature="IXZUPWBqk7KTrRmcT0d1UImJei54rc8S0B1v+qgTiYLU6diSKzngnH/5gHE5uBZIYrS7AicGMZPc27tOsujJCw=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.35</title>
       <pubDate>Sat, 12 Dec 2026 09:38:32 +0000</pubDate>
       <sparkle:version>175</sparkle:version>
