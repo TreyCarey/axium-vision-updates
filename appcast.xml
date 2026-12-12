@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.34</title>
+      <pubDate>Sat, 12 Dec 2026 08:24:32 +0000</pubDate>
+      <sparkle:version>174</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.34</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Navigation: libraries and playlists in their own pane, their contents below; audio in a service gets a clickable waveform.</p>
+<h3>New Features</h3>
+<ul><li>The Show sidebar has two panes: choose a library or playlist above, and its presentations or service order appear below. Libraries and playlists no longer expand inline.</li><li>Selecting an audio file in a service shows a waveform tile with its name and length in the slide grid. Click the tile to play it on the Audio layer.</li><li>The presentation on air and the library or playlist it came from keep a red on-air mark while you browse other sources.</li></ul>
+<h3>Improvements</h3>
+<ul><li>The selected library or playlist and the divider between the two panes are remembered across restarts. Both panes scroll on their own.</li><li>Drag presentations from a library straight onto a playlist in the upper pane.</li><li>The search field above the lower pane searches the selected library (titles and lyrics) or service.</li><li>In the Continuous Playlist, choosing a playlist shows that whole service.</li><li>Audio tiles also appear in the Continuous Playlist and are marked live while they play. Existing audio entries need no re-import.</li><li>Remote Control: requests from devices that are not paired no longer reach the interface&#x27;s main thread, and per-device limits now count each IPv6 network as one device.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Fixed selecting an audio file in a service leaving the slide grid empty, with nothing to click to play it.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Choosing a library or playlist only browses it; open a presentation by selecting it in the lower pane, as before.</li><li>Waveforms are drawn in the Operator only and never on outputs. A file that can&#x27;t be read shows a plain audio tile instead.</li><li>SDI audio at 25, 24 and 23.98 fps was verified with a simulated DeckLink card; a physical card still needs a listening check.</li><li>BUG-007 (DeckLink capture audio on an older Intel iMac) is not confirmed fixed; it needs a new audio trace on that Mac.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.34-build.174/Axium-Vision-0.5.0-alpha.2.34-174.zip" length="48544231" type="application/octet-stream" sparkle:edSignature="YnivGBpvpTpzckIWxOGvFB5rw498byPhkyAF9gmBnwpLsm69+QdZOTFmOrcZ8ZEvfWfj1xd/v+Z85RFEb3seCg=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.33</title>
       <pubDate>Sat, 12 Dec 2026 02:50:52 +0000</pubDate>
       <sparkle:version>173</sparkle:version>
