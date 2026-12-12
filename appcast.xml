@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.38</title>
+      <pubDate>Sat, 12 Dec 2026 20:27:51 +0000</pubDate>
+      <sparkle:version>178</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.38</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Fixes audio that stopped starting during a service, Looks Presentation themes and Quick Edit closing by itself, and adds bilingual import, a Theme Editor and a Stage Editor button.</p>
+<h3>New Features</h3>
+<ul><li>Bilingual lyrics on import: when a slide has English and Spanish lines, the Spanish lines move to the slide&#x27;s Spanish translation and the English stays as the slide text. Detection runs offline; nothing is translated or sent anywhere.</li><li>Bilingual detection keeps slide divisions, order, groups and arrangements. Lines that can&#x27;t be told apart (names, Aleluya, Amén) stay with the lines around them. The import report says what was detected so you can review it.</li><li>Theme Editor: the theme being edited and its layout are chosen in the editor&#x27;s own bar, so you can move from theme to theme without leaving it. It is also in View ▸ Theme Editor.</li><li>Right-click a theme in the Theme gallery and choose Edit to open it in the Theme Editor. Built-in themes are edited as a copy.</li><li>A Stage Editor button beside Bible in the toolbar opens the stage layout editor directly. It is also in View ▸ Stage Editor.</li></ul>
+<h3>Improvements</h3>
+<ul><li>Hardware discovery (audio devices, cameras, Syphon sources) no longer runs on the Engine&#x27;s main thread, so a slow device can&#x27;t hold up media playback.</li><li>The Engine log records any moment its main thread stops answering, with where it was stuck, to help diagnose rare playback problems.</li><li>Pasted lyrics in New Song are checked for English and Spanish in the same way as imported files.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Audio could get stuck at 0:00 with no sound when you clicked a waveform. New players could not start while the Engine was busy with device discovery, which now runs separately.</li><li>Quick Edit no longer closes when the pointer, a click or focus moves away from it. It closes only with Done or Esc (changes kept) or Cancel (the slide&#x27;s words put back).</li><li>While Quick Edit is open, clicking a slide or pressing Space or an arrow key no longer takes a slide live; the typing caret returns to Quick Edit instead.</li><li>Looks: the Presentation theme row did nothing for general presentations, so Broadcast and other outputs kept the Audience design. Each output now shows its own Presentation theme, and switching Looks updates slides already on air.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>The audio fix addresses the cause found in testing; it has not yet been confirmed during a live service on the production hardware. If audio stops again, please send the Engine log.</li><li>Bilingual detection covers English and Spanish only. Slides that already have a Spanish translation, and songs with a language set, are left as they are.</li><li>Scrolling text is not available yet. SDI output and DeckLink audio stutter on hardware (BUG-007) are still under investigation.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.38-build.178/Axium-Vision-0.5.0-alpha.2.38-178.zip" length="49205609" type="application/octet-stream" sparkle:edSignature="UgvSfwIYQCuTlThvWCxOXNzjesKbixfwb8xeQ0+R2134oN+z/2pPrsHEe8AAdJzIrUtr1QZSXjOD8Jj/WJOnBQ=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.37</title>
       <pubDate>Sat, 12 Dec 2026 15:35:06 +0000</pubDate>
       <sparkle:version>177</sparkle:version>
