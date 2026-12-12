@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.37</title>
+      <pubDate>Sat, 12 Dec 2026 15:35:06 +0000</pubDate>
+      <sparkle:version>177</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.37</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Audio entries in a service get their own right-click menu and a Play in Background option.</p>
+<h3>New Features</h3>
+<ul><li>Play in Background: right-click an audio entry&#x27;s waveform to turn it on. The audio then keeps playing while you take other slides, open other presentations and use Clear Slide. Clear Audio, Clear All and the transport stop it.</li><li>Background audio is independent of looping: a song can play once in the background while you advance lyrics in another presentation.</li><li>Audio entries have a right-click menu: Play in Background, Media Inspector, Playback Behavior (Media Default, Loop, Play Once), Add Action with MIDI, Go to Next Timer, and Copy, Paste After and Delete.</li><li>An audio entry&#x27;s MIDI and slide actions run once when you click its waveform. They never run again when you advance other slides.</li></ul>
+<h3>Improvements</h3>
+<ul><li>A playing audio entry has a green dashed outline, distinct from the red outline of the slide on air. Its tile shows small icons for Play in Background, looping, MIDI and its timer.</li><li>The audio entry settings are saved with the service, kept after a restart, and included in show package exports. They work in both the standard and the Continuous Playlist view.</li><li>Right-clicking or changing an audio entry&#x27;s settings never plays it or sends MIDI.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Right-clicking an audio waveform now opens a menu (it did nothing before).</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Without Play in Background, an audio entry now stops when the next slide is taken or the slide is cleared, like a slide&#x27;s own audio.</li><li>There is one Audio layer: a slide with its own audio cue replaces background audio.</li><li>An audio entry&#x27;s Go to Next Timer moves to the next service entry after the time you set, counted from the click. Triggering anything else first cancels it.</li><li>Scrolling text is not available yet. SDI output and DeckLink audio stutter on hardware (BUG-007) are still under investigation.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.37-build.177/Axium-Vision-0.5.0-alpha.2.37-177.zip" length="49010339" type="application/octet-stream" sparkle:edSignature="6OcXj4fzGULLycegsktHZb1v/2l+Ccrt3wiXA7LZbLfqA8zRFC4O61rVJeG/UaI4saQuffl+9ai0Iqi7TlICBQ=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.36</title>
       <pubDate>Sat, 12 Dec 2026 10:18:59 +0000</pubDate>
       <sparkle:version>176</sparkle:version>
