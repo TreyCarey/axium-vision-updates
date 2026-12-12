@@ -516,6 +516,17 @@
       "edSignature": "/wXRvnhNV6pmI7wyJ4UfhaUqRUgekXvIE/OQo6IjgZI4XaYVCvSQfqWAJspwYVpE9JM3kfoQCIuvTYkKCFj5Ag==",
       "notesHTML": "<p>Reliability and security: a stalled Engine now restarts on its own, and imported media references are checked.</p>\n<h3>New Features</h3>\n<ul><li>The pairing QR code now carries the Mac&#x27;s certificate fingerprint, so the iPad and iPhone app can verify it is pairing with this Mac before sending the code.</li></ul>\n<h3>Improvements</h3>\n<ul><li>An Engine that stops responding for 20 seconds is restarted automatically and restores what was on air; before, it could stay frozen until Axium Vision was quit.</li><li>Show packages keep the details a newer or older Axium Vision does not understand, object by object, so a Mac \u2192 iPad \u2192 Mac round trip loses nothing.</li><li>Theme and Linked Graphics exports include only media whose content matches the file it refers to.</li></ul>\n<h3>Bug Fixes</h3>\n<ul><li>Fixed imported shows, themes and Linked Graphics being able to point at files outside the media library.</li><li>Fixed a show from another Mac playing a different file that happened to sit at the same path, instead of its own media.</li></ul>\n<h3>Important Known Limitations</h3>\n<ul><li>SDI audio at 25, 24 and 23.98 fps was verified with a simulated DeckLink card; a physical card still needs a listening check.</li><li>BUG-007 (DeckLink capture audio on an older Intel iMac) is not confirmed fixed; it needs a new audio trace on that Mac.</li></ul>\n",
       "date": "2026-12-11T22:43:09+00:00"
+    },
+    {
+      "version": "0.5.0-alpha.2.33",
+      "build": 173,
+      "channel": "alpha",
+      "minimumSystemVersion": "12.0",
+      "url": "https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.33-build.173/Axium-Vision-0.5.0-alpha.2.33-173.zip",
+      "length": 48449776,
+      "edSignature": "iR8LrQp4BpTs9ajl22HKbJ/+861pn9jWka/dTv2XS0XFAA3JRzB8rtqU12roiPPBEiRV9VRlx+I41jKaJPNZBg==",
+      "notesHTML": "<p>Diagnostics: interface hang reports are accurate and now say where Axium Vision was stuck.</p>\n<h3>New Features</h3>\n<ul><li>When the Axium Vision window stops responding for more than 2 seconds, the hang report now includes where it was stuck, what it was doing and whether the outputs kept running (Crash &amp; Error Reports only).</li></ul>\n<h3>Improvements</h3>\n<ul><li>If Axium Vision is force quit while it is not responding, the next launch still reports where it was stuck.</li><li>Hang reports record sleep, wake and display changes in the steps leading up to them.</li><li>Show packages with an unusually large file are refused with a clear message instead of being loaded into memory.</li></ul>\n<h3>Bug Fixes</h3>\n<ul><li>Fixed time the Mac spent asleep being reported as the interface not responding.</li><li>Fixed a later Engine restart being timed from an earlier, unrelated interface pause.</li></ul>\n<h3>Important Known Limitations</h3>\n<ul><li>Hang reports before this version have no stack and may include sleep time; they cannot be reclassified after the fact.</li><li>SDI audio at 25, 24 and 23.98 fps was verified with a simulated DeckLink card; a physical card still needs a listening check.</li><li>BUG-007 (DeckLink capture audio on an older Intel iMac) is not confirmed fixed; it needs a new audio trace on that Mac.</li></ul>\n",
+      "date": "2026-12-12T02:50:52+00:00"
     }
   ]
 }

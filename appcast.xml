@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.33</title>
+      <pubDate>Sat, 12 Dec 2026 02:50:52 +0000</pubDate>
+      <sparkle:version>173</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.33</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Diagnostics: interface hang reports are accurate and now say where Axium Vision was stuck.</p>
+<h3>New Features</h3>
+<ul><li>When the Axium Vision window stops responding for more than 2 seconds, the hang report now includes where it was stuck, what it was doing and whether the outputs kept running (Crash &amp; Error Reports only).</li></ul>
+<h3>Improvements</h3>
+<ul><li>If Axium Vision is force quit while it is not responding, the next launch still reports where it was stuck.</li><li>Hang reports record sleep, wake and display changes in the steps leading up to them.</li><li>Show packages with an unusually large file are refused with a clear message instead of being loaded into memory.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Fixed time the Mac spent asleep being reported as the interface not responding.</li><li>Fixed a later Engine restart being timed from an earlier, unrelated interface pause.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Hang reports before this version have no stack and may include sleep time; they cannot be reclassified after the fact.</li><li>SDI audio at 25, 24 and 23.98 fps was verified with a simulated DeckLink card; a physical card still needs a listening check.</li><li>BUG-007 (DeckLink capture audio on an older Intel iMac) is not confirmed fixed; it needs a new audio trace on that Mac.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.33-build.173/Axium-Vision-0.5.0-alpha.2.33-173.zip" length="48449776" type="application/octet-stream" sparkle:edSignature="iR8LrQp4BpTs9ajl22HKbJ/+861pn9jWka/dTv2XS0XFAA3JRzB8rtqU12roiPPBEiRV9VRlx+I41jKaJPNZBg=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.32</title>
       <pubDate>Fri, 11 Dec 2026 22:43:09 +0000</pubDate>
       <sparkle:version>172</sparkle:version>
