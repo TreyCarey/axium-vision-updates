@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.42</title>
+      <pubDate>Sun, 13 Dec 2026 16:53:10 +0000</pubDate>
+      <sparkle:version>183</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.42</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Reliability update: steady Operator memory during long services, and remotes can start audio entries.</p>
+<h3>New Features</h3>
+<ul><li>Remote Control can start a standalone audio entry in the service, as a click on its waveform tile does on the desktop. The slide on air stays. It needs the Media permission.</li></ul>
+<h3>Improvements</h3>
+<ul><li>The Stage Editor&#x27;s &quot;Use on&quot; screen list is rebuilt only when the stage screens or their layouts change, not on every slide take.</li><li>DeckLink inputs restart capture only when the incoming signal&#x27;s format really changes. A repeated format notice on a steady signal no longer pauses the input. This is one suspected cause of the DeckLink audio stutter.</li><li>Audio Diagnostic recordings keep every value, and the comparison tool reads recordings made by earlier versions.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>After the Stage Editor had been opened once, every slide take kept a copy of its stage screen checkboxes, so the Operator&#x27;s memory grew for the rest of the session.</li><li>Several settings, inspector and import controls kept themselves in memory after their page was rebuilt. They are now released with the page.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Bilingual sorting covers English and Spanish only. Lines that could be either language stay with the lines around them.</li><li>Scrolling text is not available yet. SDI output and DeckLink audio stutter on hardware (BUG-007) are still under investigation. Audio and output behaviour has not been rechecked on the production hardware in this build.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.42-build.183/Axium-Vision-0.5.0-alpha.2.42-183.zip" length="49400968" type="application/octet-stream" sparkle:edSignature="Vr8cQexInfRjqAui0juTAC1zHc3bjvCvKgSAqMCI6daHbHPDZvW3ACM/RUuu7PrgWG4wnCnoc2Lvoh51rgOIDw=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.41</title>
       <pubDate>Sun, 13 Dec 2026 15:45:15 +0000</pubDate>
       <sparkle:version>181</sparkle:version>
