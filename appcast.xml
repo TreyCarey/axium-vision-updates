@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.41</title>
+      <pubDate>Sun, 13 Dec 2026 15:45:15 +0000</pubDate>
+      <sparkle:version>181</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.41</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Remote Control update for audio entries: remotes can show which audio entry is playing and stop the Audio layer on its own.</p>
+<h3>New Features</h3>
+<ul><li>Remote Control can stop the Audio layer on its own (Clear Audio), with the Media permission. Slides and the other layers are not touched.</li></ul>
+<h3>Improvements</h3>
+<ul><li>Remote Control now tells remotes each media entry&#x27;s kind (audio, video or image) and length, and which service entry a playing layer was started from, so two entries of the same file are told apart.</li><li>Remotes can see when an audio entry is set to play in the background.</li><li>The Engine log now records each time playing audio re-aligns to its timeline, and by how much, so a brief dip heard during a service can be traced in the diagnostics export.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>None in this update.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Bilingual sorting covers English and Spanish only. Lines that could be either language stay with the lines around them.</li><li>Scrolling text is not available yet. SDI output and DeckLink audio stutter on hardware (BUG-007) are still under investigation. Audio and output behaviour has not been rechecked on the production hardware in this build.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.41-build.181/Axium-Vision-0.5.0-alpha.2.41-181.zip" length="49394263" type="application/octet-stream" sparkle:edSignature="NRhDpdU3+0ZPobctLTGs/WfCkI9nGOhrjLwM1/Sk2qQr2uPZfEGo/wamRix1nbry+5m6ZWhDjCPjiNIIsIdHDg=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.40</title>
       <pubDate>Sun, 13 Dec 2026 15:17:07 +0000</pubDate>
       <sparkle:version>180</sparkle:version>

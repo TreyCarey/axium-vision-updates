@@ -604,6 +604,17 @@
       "edSignature": "0VoGWZusfPs/a1lUK+YBDgEXR93/0F9h4xuijdI1eAfbHu/RqtEneyYWqB0zripbCBFowOCsNT9T7EGQopwJBw==",
       "notesHTML": "<p>Reliability update from extended overnight testing: lower Engine memory use with clock and countdown slides, and more careful English/Spanish line sorting.</p>\n<h3>New Features</h3>\n<ul><li>The Diagnostics window now shows how much graphics memory each Engine render cache holds, so memory use can be checked during a long service.</li></ul>\n<h3>Improvements</h3>\n<ul><li>Clock, countdown and stage timer slides no longer push other slides out of the Engine&#x27;s slide cache, so the next slide stays ready to take while a clock is on screen.</li><li>English/Spanish sorting leaves lines made only of words both languages sing, such as &quot;Oh oh oh&quot;, &quot;Hosanna&quot; or &quot;Am\u00e9n&quot;, with the lines around them.</li></ul>\n<h3>Bug Fixes</h3>\n<ul><li>Engine memory grew during long services when clock or countdown slides were taken repeatedly: each take kept its last frame. Frames are now released once the slide is off screen.</li><li>A line such as &quot;Oh oh oh&quot; was counted as English when sorting bilingual lyrics, so in a Spanish verse it could move to the English box.</li></ul>\n<h3>Important Known Limitations</h3>\n<ul><li>Bilingual sorting covers English and Spanish only. Lines that could be either language stay with the lines around them.</li><li>Scrolling text is not available yet. SDI output and DeckLink audio stutter on hardware (BUG-007) are still under investigation. Audio and output behaviour has not been rechecked on the production hardware in this build.</li></ul>\n",
       "date": "2026-12-13T15:17:07+00:00"
+    },
+    {
+      "version": "0.5.0-alpha.2.41",
+      "build": 181,
+      "channel": "alpha",
+      "minimumSystemVersion": "12.0",
+      "url": "https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.41-build.181/Axium-Vision-0.5.0-alpha.2.41-181.zip",
+      "length": 49394263,
+      "edSignature": "NRhDpdU3+0ZPobctLTGs/WfCkI9nGOhrjLwM1/Sk2qQr2uPZfEGo/wamRix1nbry+5m6ZWhDjCPjiNIIsIdHDg==",
+      "notesHTML": "<p>Remote Control update for audio entries: remotes can show which audio entry is playing and stop the Audio layer on its own.</p>\n<h3>New Features</h3>\n<ul><li>Remote Control can stop the Audio layer on its own (Clear Audio), with the Media permission. Slides and the other layers are not touched.</li></ul>\n<h3>Improvements</h3>\n<ul><li>Remote Control now tells remotes each media entry&#x27;s kind (audio, video or image) and length, and which service entry a playing layer was started from, so two entries of the same file are told apart.</li><li>Remotes can see when an audio entry is set to play in the background.</li><li>The Engine log now records each time playing audio re-aligns to its timeline, and by how much, so a brief dip heard during a service can be traced in the diagnostics export.</li></ul>\n<h3>Bug Fixes</h3>\n<ul><li>None in this update.</li></ul>\n<h3>Important Known Limitations</h3>\n<ul><li>Bilingual sorting covers English and Spanish only. Lines that could be either language stay with the lines around them.</li><li>Scrolling text is not available yet. SDI output and DeckLink audio stutter on hardware (BUG-007) are still under investigation. Audio and output behaviour has not been rechecked on the production hardware in this build.</li></ul>\n",
+      "date": "2026-12-13T15:45:15+00:00"
     }
   ]
 }
