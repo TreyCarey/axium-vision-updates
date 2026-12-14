@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.45</title>
+      <pubDate>Mon, 14 Dec 2026 03:00:52 +0000</pubDate>
+      <sparkle:version>186</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.45</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Output flicker fixes and playlist item duplication.</p>
+<h3>New Features</h3>
+<ul><li>Duplicate playlist items from the right-click menu or with ⌘D. Works for presentations, audio, video, images and several selected items. Copies go directly below the originals.</li><li>Duplicated items keep their theme, overrides, MIDI actions, timers, transitions and playback settings. Each copy can then be changed alone, without copying the presentation or media file in the library.</li></ul>
+<h3>Improvements</h3>
+<ul><li>Diagnostics now record output timing details: changes that waited for their content, empty frames, slide cache misses, failed GPU frames and output windows rebuilt after a display change.</li><li>Changing the level, mute, fit or fades of a video on air no longer restarts it.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Fixed brief flicker on outputs when a slide or image went live before it was ready for that output. The previous picture now stays until the new one is ready.</li><li>Slides needed on air are now prepared before background preloading, and preloading no longer pushes out slides in use.</li><li>Fixed a one-frame flash at the loop point of videos using Soft Loop.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Flicker fixes were verified with simulated DeckLink and virtual outputs only. Physical HDMI and SDI outputs have not been rechecked in this build.</li><li>Scrolling text is not available yet. SDI output and DeckLink audio stutter on hardware (BUG-007) are still under investigation.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.45-build.186/Axium-Vision-0.5.0-alpha.2.45-186.zip" length="49907553" type="application/octet-stream" sparkle:edSignature="Qzu6iZAc2JxXejUFDWbh6J8XrMHEOfr4L978YR6SwjEK2jzyl/KENt9NyQt+dAHoRyTs/6eyY+qm8whFXkFaBA=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.44</title>
       <pubDate>Mon, 14 Dec 2026 01:53:35 +0000</pubDate>
       <sparkle:version>185</sparkle:version>
