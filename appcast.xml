@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.47</title>
+      <pubDate>Mon, 14 Dec 2026 07:18:56 +0000</pubDate>
+      <sparkle:version>188</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.47</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Support bundles, a lightweight event history and tools to reproduce production problems on a test copy.</p>
+<h3>New Features</h3>
+<ul><li>Help ▸ Export Support Bundle… saves a zip with the parts you choose: logs, library, design, screens and routing, preferences, hardware, performance and optional media.</li><li>The export window shows an estimated size, a progress bar and Cancel. The bundle is only saved where you choose. Nothing is uploaded.</li><li>A bounded event history records slide triggers, edits and saves, audio, Look changes, late frames and every Engine command with its result.</li></ul>
+<h3>Improvements</h3>
+<ul><li>Support bundles never include passwords, tokens, certificates or private keys. Secret values found in logs or settings are removed and counted.</li><li>The event history never contains slide words. An edit records which presentation changed and a short fingerprint of its text.</li><li>The event history is kept to two files of 8 MB per process and costs a few microseconds an event.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>None in this build beyond 0.5.0-alpha.2.46.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>A test copy rebuilt from a bundle uses simulated displays, DeckLink and audio devices. Hardware timing problems may not reproduce on it.</li><li>Late output frames while editing during a show are still under investigation. The event history now records them for the next report.</li><li>Verified with simulated DeckLink and virtual audio outputs only. Physical outputs have not been rechecked in this build.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.47-build.188/Axium-Vision-0.5.0-alpha.2.47-188.zip" length="50199211" type="application/octet-stream" sparkle:edSignature="ewHfJlcN1InYvxMXWlmxKRVwKlLS2s0ZtEMhFR/6ajeSQy/1olBCONOe0ebjTN/ryfopf1YY/GHqaWLp67jxCw=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.46</title>
       <pubDate>Mon, 14 Dec 2026 06:35:18 +0000</pubDate>
       <sparkle:version>187</sparkle:version>
