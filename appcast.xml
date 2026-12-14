@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.44</title>
+      <pubDate>Mon, 14 Dec 2026 01:53:35 +0000</pubDate>
+      <sparkle:version>185</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.44</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Slide data fixes, stage language filters, theme and Look editing, and song group shortcuts.</p>
+<h3>New Features</h3>
+<ul><li>Stage layouts can show or hide English, Spanish, other languages and unassigned lyrics on their own. Set it in the Stage Editor or under Screens ▸ Stage Layout ▸ Standard Layout Lyrics.</li><li>Song group shortcuts: keys for Verse 1–9, Chorus, Pre-Chorus, Bridge, Intro, Ending, Tag and more take that group of the active arrangement live. Edit or reset them in Settings ▸ Keyboard Shortcuts.</li></ul>
+<h3>Improvements</h3>
+<ul><li>Edit now changes the theme itself, including built-in themes, so every presentation using it updates. Duplicate, Save As and Revert to Original are separate actions.</li><li>Changes to the active Look reach the outputs at once. Editing a Look that is not active saves it without making it live.</li><li>Stage layouts show the Spanish lines of mixed English and Spanish slides in their Spanish boxes, as bilingual themes do.</li><li>Conflicting group shortcuts are flagged and not used until resolved. Shortcuts never act while you are typing or editing text.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Splitting a slide no longer drops its translation. Both slides keep both languages, divided line for line where possible and flagged for review otherwise.</li><li>Splitting while previewing a translation, or a slide sorted into two languages automatically, now divides the words shown.</li><li>Copied, pasted, duplicated and split slides keep their own theme, text formatting and object properties.</li><li>Dividing a slide in Reflow keeps its translations and formatting instead of setting the translation aside.</li><li>Saving in Reflow no longer replaces formatting or theme changes made elsewhere since it opened. Opening Reflow on a song whose theme is missing keeps that theme.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Bilingual sorting covers English and Spanish only. Lines that could be either language stay with the lines around them.</li><li>Scrolling text is not available yet. SDI output and DeckLink audio stutter on hardware (BUG-007) are still under investigation. Output behaviour has not been rechecked on production hardware in this build.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.44-build.185/Axium-Vision-0.5.0-alpha.2.44-185.zip" length="49844948" type="application/octet-stream" sparkle:edSignature="hRy41wi5x5fE8RAYFPauukHXh0RTWSmCrWM9z7tYUPS6VKod8gwHxAsAUp5u5nBCrHmbJ84P1aEt+Tccb43XCA=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.43</title>
       <pubDate>Sun, 13 Dec 2026 17:53:38 +0000</pubDate>
       <sparkle:version>184</sparkle:version>
