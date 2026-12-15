@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.48</title>
+      <pubDate>Tue, 15 Dec 2026 04:52:02 +0000</pubDate>
+      <sparkle:version>189</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.48</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Fixes from a real support bundle: bilingual songs keep each translation on its own slide, and output reports say what the audience saw.</p>
+<h3>New Features</h3>
+<ul><li>When a DeckLink card shows frames late, drops them or runs out of frames, the log and event history now record it as a fault visible on the output.</li><li>The support bundle&#x27;s hardware inventory now lists DeckLink connectors, audio devices, the default audio output and bus routing.</li></ul>
+<h3>Improvements</h3>
+<ul><li>A &quot;frame late&quot; log line on a DeckLink output now says whether the frame was still within the card&#x27;s buffer and was shown on time.</li><li>The Engine checks camera and microphone permission every five seconds instead of every second, saving a few milliseconds of Engine time each second.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>New Song with a lines-per-slide preset no longer cuts between an English line and its Spanish line. Each slide now keeps its own Spanish translation.</li><li>Before this fix, pasted bilingual lyrics could give every slide the previous slide&#x27;s Spanish and leave Spanish-only slides behind.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Songs already created with shifted translations are not changed automatically. Recreate them or correct the translations in the editor.</li><li>Editing the next slide while a slide is live updates the stage display&#x27;s next-slide text only when the next slide is taken.</li><li>Late output frames while editing during a show are not reproduced on test hardware. They are now recorded in more detail for the next report.</li><li>Verified with simulated DeckLink and virtual audio outputs only. Physical outputs have not been rechecked in this build.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.48-build.189/Axium-Vision-0.5.0-alpha.2.48-189.zip" length="50228901" type="application/octet-stream" sparkle:edSignature="+dr2RhStrDKDgZ0NTyljqfi+qH3BVBvd0VZ6KxG7mVBNbKW9FkL9rln5CcFeYmQceAp1+q4Sz/Aq78IHa3FEAA=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.47</title>
       <pubDate>Mon, 14 Dec 2026 07:18:56 +0000</pubDate>
       <sparkle:version>188</sparkle:version>
