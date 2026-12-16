@@ -714,6 +714,17 @@
       "edSignature": "BHu2cLuV51kj3dZWZHQk58zafqXqKYtdBcj7ZUzosQXNwYj4KeUjPQGLG5BwIjCsPCs0dScPmeLnGalNMKNICQ==",
       "notesHTML": "<p>Imported MIDI actions wait for confirmation, lower CPU and GPU memory use, and safer remote control.</p>\n<h3>New Features</h3>\n<ul><li>Imported MIDI actions wait for confirmation in Settings \u25b8 MIDI \u25b8 Imported MIDI Actions before they send. Existing actions keep sending; only actions an import adds or changes wait.</li></ul>\n<h3>Improvements</h3>\n<ul><li>Slide and text caches are now limited by memory size as well as count, sized to the graphics card, so long services on several outputs cannot fill the graphics memory.</li><li>The Engine uses less CPU while output previews show an unchanged picture, and output meters cost less to measure.</li><li>Giving a remote device the Administrator role asks for confirmation and explains why a browser remote should be used only on a trusted network.</li><li>The live input audio diagnostic judges the source by stream gaps, repeated packets and damage that follows packet boundaries, so speech and pauses are no longer reported as damage.</li></ul>\n<h3>Bug Fixes</h3>\n<ul><li>Remote commands that move relative to the live slide (next, previous, section) are refused unless the remote says what it shows as live. Current Axium Vision Mobile and the browser remote already do.</li></ul>\n<h3>Important Known Limitations</h3>\n<ul><li>Older remote scripts that send next or previous without expectLive must be updated.</li><li>Verified with simulated DeckLink and virtual audio outputs only. SDI lip sync and capture formats need a physical check.</li></ul>\n",
       "date": "2026-12-16T00:00:07+00:00"
+    },
+    {
+      "version": "0.5.0-alpha.2.51",
+      "build": 193,
+      "channel": "alpha",
+      "minimumSystemVersion": "12.0",
+      "url": "https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.51-build.193/Axium-Vision-0.5.0-alpha.2.51-193.zip",
+      "length": 50742044,
+      "edSignature": "IVpu7SnrYlC1upa8thbsUFekfIz2y/xkBo8JqRCMCn0Dz/rNpXNGMSModISWZaWbdmhy7M+Rc10HtzE9ThqVBQ==",
+      "notesHTML": "<p>Leaner slide uploads, more regression tests for song tools, and stronger long-run reliability checks.</p>\n<h3>Improvements</h3>\n<ul><li>Slides go to the graphics card straight from the drawn bitmap, skipping two full-frame copies per new slide. The picture is byte-for-byte the same.</li><li>New automated tests cover Repair Shifted Translations (Apply and Save as Copy keep every line), New Song duplicate detection by title or CCLI number, and dated playlist duplicates.</li><li>Long-running reliability checks now play the service for the full test time, exercise remote control, MIDI and all five outputs together, and judge memory and file growth over the whole run.</li></ul>\n<h3>Bug Fixes</h3>\n<ul><li>Performance measurements now record how long the Operator takes to become ready at startup.</li></ul>\n<h3>Important Known Limitations</h3>\n<ul><li>Verified with simulated DeckLink and virtual audio outputs only. SDI lip sync and capture formats need a physical check.</li><li>Older remote scripts that send next or previous without expectLive must be updated.</li></ul>\n",
+      "date": "2026-12-16T09:07:39+00:00"
     }
   ]
 }
