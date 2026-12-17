@@ -725,6 +725,17 @@
       "edSignature": "IVpu7SnrYlC1upa8thbsUFekfIz2y/xkBo8JqRCMCn0Dz/rNpXNGMSModISWZaWbdmhy7M+Rc10HtzE9ThqVBQ==",
       "notesHTML": "<p>Leaner slide uploads, more regression tests for song tools, and stronger long-run reliability checks.</p>\n<h3>Improvements</h3>\n<ul><li>Slides go to the graphics card straight from the drawn bitmap, skipping two full-frame copies per new slide. The picture is byte-for-byte the same.</li><li>New automated tests cover Repair Shifted Translations (Apply and Save as Copy keep every line), New Song duplicate detection by title or CCLI number, and dated playlist duplicates.</li><li>Long-running reliability checks now play the service for the full test time, exercise remote control, MIDI and all five outputs together, and judge memory and file growth over the whole run.</li></ul>\n<h3>Bug Fixes</h3>\n<ul><li>Performance measurements now record how long the Operator takes to become ready at startup.</li></ul>\n<h3>Important Known Limitations</h3>\n<ul><li>Verified with simulated DeckLink and virtual audio outputs only. SDI lip sync and capture formats need a physical check.</li><li>Older remote scripts that send next or previous without expectLive must be updated.</li></ul>\n",
       "date": "2026-12-16T09:07:39+00:00"
+    },
+    {
+      "version": "0.5.0-alpha.2.52",
+      "build": 194,
+      "channel": "alpha",
+      "minimumSystemVersion": "12.0",
+      "url": "https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.52-build.194/Axium-Vision-0.5.0-alpha.2.52-194.zip",
+      "length": 50690896,
+      "edSignature": "TS5pdHkwINdvfDPj8dOyCwBuBn+8HkU1FL+162aRNhTQ9iduQPHLqVYWGFj1Seg0y1lWT9gQzjIP4t/k2DI/Bw==",
+      "notesHTML": "<p>Steadier memory during long services, and reliability checks that now exercise slide MIDI for real.</p>\n<h3>Improvements</h3>\n<ul><li>Long-running reliability checks now send slide MIDI to a test receiver and fail if nothing arrives, and they judge memory by physical footprint, which memory compression cannot hide.</li></ul>\n<h3>Bug Fixes</h3>\n<ul><li>Editing one slide no longer redraws the thumbnails of the song&#x27;s other slides. Over a long service the Operator&#x27;s memory kept growing, about 1.5 MB per minute; in a 7-hour test it now stays flat.</li></ul>\n<h3>Important Known Limitations</h3>\n<ul><li>Verified with simulated DeckLink and virtual audio outputs only. SDI lip sync and capture formats need a physical check.</li><li>Older remote scripts that send next or previous without expectLive must be updated.</li></ul>\n",
+      "date": "2026-12-17T08:22:54+00:00"
     }
   ]
 }
