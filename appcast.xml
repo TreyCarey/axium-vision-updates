@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.53</title>
+      <pubDate>Fri, 18 Dec 2026 20:07:08 +0000</pubDate>
+      <sparkle:version>195</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.53</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>A redesigned Looks window, theme Rename and Delete everywhere, consistent font sizes, and clearer slide thumbnails.</p>
+<h3>New Features</h3>
+<ul><li>Looks window redesign: one matrix with a column per output, sticky names and row labels, clear On, Off and Keeps states, folding advanced overrides and a separate audio section.</li><li>Theme menus in the theme picker and Theme Editor now offer Edit, Rename, Duplicate, Delete and Revert to Original. Deleting a theme in use moves its references to a theme you choose.</li><li>Show workspace: a Fit / 16:9 toggle beside the thumbnail size slider. 16:9 lays slides out for a 16:9 screen so lyrics on very wide outputs are easier to read. Thumbnails only.</li><li>Output previews can be collapsed by clicking their name, and stay collapsed after a restart. Outputs are not affected.</li></ul>
+<h3>Improvements</h3>
+<ul><li>Font sizes are now shown as pixels of a 1080-line screen in every editor, matching other presentation software. Stored sizes are unchanged, so nothing looks different on any output.</li><li>Group headings above slide groups are larger, and the divider between Libraries and the playlist is easier to see and drag.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Output preview meters now follow audio routed to Blackmagic Desktop Video devices; their outputs were not recognised, so the meters stayed inactive.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Output meters were verified with simulated DeckLink outputs. SDI embedded, Desktop Video and HDMI audio need a physical check.</li><li>Font sizes now read about twice as large on editors that used a 1920 × 540 screen: the text itself is unchanged.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.53-build.195/Axium-Vision-0.5.0-alpha.2.53-195.zip" length="50838318" type="application/octet-stream" sparkle:edSignature="8vCl2ndsp9WXurqz7LmVmk5Hs4yekO8qm/NwUjKU9hbnTk+Nyc+3/3jd38Q3x+v6CoQcMggq6h2PVwa6mCTrAA=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.52</title>
       <pubDate>Thu, 17 Dec 2026 08:22:54 +0000</pubDate>
       <sparkle:version>194</sparkle:version>

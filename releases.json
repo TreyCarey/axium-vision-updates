@@ -736,6 +736,17 @@
       "edSignature": "TS5pdHkwINdvfDPj8dOyCwBuBn+8HkU1FL+162aRNhTQ9iduQPHLqVYWGFj1Seg0y1lWT9gQzjIP4t/k2DI/Bw==",
       "notesHTML": "<p>Steadier memory during long services, and reliability checks that now exercise slide MIDI for real.</p>\n<h3>Improvements</h3>\n<ul><li>Long-running reliability checks now send slide MIDI to a test receiver and fail if nothing arrives, and they judge memory by physical footprint, which memory compression cannot hide.</li></ul>\n<h3>Bug Fixes</h3>\n<ul><li>Editing one slide no longer redraws the thumbnails of the song&#x27;s other slides. Over a long service the Operator&#x27;s memory kept growing, about 1.5 MB per minute; in a 7-hour test it now stays flat.</li></ul>\n<h3>Important Known Limitations</h3>\n<ul><li>Verified with simulated DeckLink and virtual audio outputs only. SDI lip sync and capture formats need a physical check.</li><li>Older remote scripts that send next or previous without expectLive must be updated.</li></ul>\n",
       "date": "2026-12-17T08:22:54+00:00"
+    },
+    {
+      "version": "0.5.0-alpha.2.53",
+      "build": 195,
+      "channel": "alpha",
+      "minimumSystemVersion": "12.0",
+      "url": "https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.53-build.195/Axium-Vision-0.5.0-alpha.2.53-195.zip",
+      "length": 50838318,
+      "edSignature": "8vCl2ndsp9WXurqz7LmVmk5Hs4yekO8qm/NwUjKU9hbnTk+Nyc+3/3jd38Q3x+v6CoQcMggq6h2PVwa6mCTrAA==",
+      "notesHTML": "<p>A redesigned Looks window, theme Rename and Delete everywhere, consistent font sizes, and clearer slide thumbnails.</p>\n<h3>New Features</h3>\n<ul><li>Looks window redesign: one matrix with a column per output, sticky names and row labels, clear On, Off and Keeps states, folding advanced overrides and a separate audio section.</li><li>Theme menus in the theme picker and Theme Editor now offer Edit, Rename, Duplicate, Delete and Revert to Original. Deleting a theme in use moves its references to a theme you choose.</li><li>Show workspace: a Fit / 16:9 toggle beside the thumbnail size slider. 16:9 lays slides out for a 16:9 screen so lyrics on very wide outputs are easier to read. Thumbnails only.</li><li>Output previews can be collapsed by clicking their name, and stay collapsed after a restart. Outputs are not affected.</li></ul>\n<h3>Improvements</h3>\n<ul><li>Font sizes are now shown as pixels of a 1080-line screen in every editor, matching other presentation software. Stored sizes are unchanged, so nothing looks different on any output.</li><li>Group headings above slide groups are larger, and the divider between Libraries and the playlist is easier to see and drag.</li></ul>\n<h3>Bug Fixes</h3>\n<ul><li>Output preview meters now follow audio routed to Blackmagic Desktop Video devices; their outputs were not recognised, so the meters stayed inactive.</li></ul>\n<h3>Important Known Limitations</h3>\n<ul><li>Output meters were verified with simulated DeckLink outputs. SDI embedded, Desktop Video and HDMI audio need a physical check.</li><li>Font sizes now read about twice as large on editors that used a 1920 \u00d7 540 screen: the text itself is unchanged.</li></ul>\n",
+      "date": "2026-12-18T20:07:08+00:00"
     }
   ]
 }
