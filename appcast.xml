@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.57</title>
+      <pubDate>Sat, 19 Dec 2026 17:14:18 +0000</pubDate>
+      <sparkle:version>200</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.57</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>One inspector design across the Slide, Theme and Stage Editors.</p>
+<h3>New Features</h3>
+<ul><li>The Slide, Theme and Stage Editors share one inspector: full-width tabs that stay in place while the pages scroll, left-aligned headings and labels, and two-column rows that fill the panel.</li><li>Tabs follow the selection in every editor: Presentation and Slide, Theme, or Layout with nothing selected; Object and Text for text; Object for images and shapes.</li><li>Stage Editor text objects get a Content section first, then font family and weight chosen separately, a numeric size in px of a 1080-line screen, capitalization, alignment, stroke and background.</li><li>The Stage Editor gains Object controls: name, position and size in canvas pixels, opacity, alignment to the canvas, arrange buttons, and Hidden and Locked.</li></ul>
+<h3>Improvements</h3>
+<ul><li>The inspector opens about 350 pt wide in all three editors and can still be resized. Long values wrap or shorten rather than widening the panel.</li><li>Presentation: Appearance, Transition, Information with a multi-line Notes field, and Music. Slide: General, Appearance, Transition, Go to Next Timer, Actions and Notes.</li><li>Go to Next Timer shows its duration and looping only while it is on. Action headings have a small add button at the right and no empty &quot;None&quot; lines.</li><li>Object: Transform, Alignment, Arrange (two rows), shape or image Appearance, and Visibility with Hidden and Locked checkboxes. Opacity shows a percentage.</li><li>Text: Style with theme status, Reset to Theme, and Copy and Paste Style; Font; Layout; Appearance with Stroke, Shadow and Background toggles; Linked Text in the Theme Editor.</li><li>The Stage Editor&#x27;s Sample Data / Live switch and sample scenario moved from the toolbar to the Layout tab&#x27;s Preview section. Update Stage Screens is unchanged.</li><li>Controls are about 26–28 pt tall with 13 pt text and 12.5 pt labels.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>A value still being typed in the inspector is saved to the object it belongs to before the selection changes.</li><li>Dragging the opacity slider records one undo step instead of one per movement.</li><li>A looping audio file with In and Out points no longer drifts at each repeat and could no longer drop about 10 ms of sound at the loop point.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Inspector widths open at the new default once. Sizes dragged in earlier builds for these three inspectors are not carried over.</li><li>The Stage renderer has no rotation, vertical alignment, shadow or stroke width, so the Stage inspector does not offer them.</li><li>Verified in isolated instances at normal and reduced window sizes with simulated outputs. Physical outputs were not used.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.57-build.200/Axium-Vision-0.5.0-alpha.2.57-200.zip" length="51273784" type="application/octet-stream" sparkle:edSignature="RfvNuRezu6610SVM3D3S3sjKyGsDfxnsZ23Aw0aNqNWWxGN7R7sbfz0wj/CSlPXLOoWskSdKITbGuXUgmf0dBA=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.56</title>
       <pubDate>Sat, 19 Dec 2026 07:53:53 +0000</pubDate>
       <sparkle:version>199</sparkle:version>
