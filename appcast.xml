@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.55</title>
+      <pubDate>Sat, 19 Dec 2026 05:59:20 +0000</pubDate>
+      <sparkle:version>198</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.55</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Look themes now win on their outputs, a Default Look for new installs, Scale + Blur for new media and tidier editors.</p>
+<h3>New Features</h3>
+<ul><li>New installations start with a Look named Default: standard layers, the presentation&#x27;s own themes and the existing audio routing. Outputs added later join it; it can be edited, renamed or duplicated.</li><li>New images and videos default to Scale + Blur. Each output fits the picture its own way: a wide 1920 × 540 picture on a 1920 × 1080 output gets a blurred fill above and below instead of black bars.</li></ul>
+<h3>Improvements</h3>
+<ul><li>Scale + Blur never stretches or crops the picture. Outputs the picture already fills show no blur, and keyed outputs stay transparent. Choices already set on media are kept.</li><li>Images with transparency, such as lower thirds, keep their layer&#x27;s behaviour and are never given a blurred background.</li><li>Slide, Theme and Stage Editors: the selection outline and handles surround what the object actually draws, including text backgrounds, padding, outline and shadow.</li><li>When the text box itself differs from what is drawn, it shows as a fine dotted outline. Moving and resizing work as before.</li><li>Looks window: compact rounded checkboxes (on, off or unchanged with the inherited state shown), a darker preset list, shorter rows and lighter headings.</li><li>Looks window: theme menus show the full theme name in a tooltip.</li><li>Theme picker: dark card surfaces and a clearer selection.</li><li>Output previews: the collapse arrow sits at the right of the header. The meter tooltip names its source, such as &quot;Main Bus&quot; or &quot;Automatic — SDI Embedded&quot;.</li><li>Slide thumbnails: badges such as a missing translation sit in the label strip, never over the lyrics.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>A theme assigned to an output in the active Look now always shows on that output, even when the presentation has a theme for all outputs or that kind of output.</li><li>Changing a presentation&#x27;s theme now changes only the outputs that use the presentation&#x27;s theme. Outputs with a Look theme keep it.</li><li>Theme picker: a wide theme next to 16:9 themes no longer floats in the middle of its card; thumbnails line up across each row.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Existing libraries keep their Looks unchanged; the Default Look is only created for a library that has none.</li><li>Scale + Blur, keyed outputs and editor selections were verified on simulated outputs. Physical SDI and LED wall checks are still needed.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.55-build.198/Axium-Vision-0.5.0-alpha.2.55-198.zip" length="50987951" type="application/octet-stream" sparkle:edSignature="x4c7IO935DWjhO16x+pATOXawKz9svsVmc+chVOYslygoVwlIf+M6KRY3Ct/p6oNdMeVe/tNkDEi3+tx4q2QBw=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.54</title>
       <pubDate>Sat, 19 Dec 2026 00:25:23 +0000</pubDate>
       <sparkle:version>196</sparkle:version>
