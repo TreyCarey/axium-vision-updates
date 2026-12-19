@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.56</title>
+      <pubDate>Sat, 19 Dec 2026 07:53:53 +0000</pubDate>
+      <sparkle:version>199</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.56</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Predictable theme changes, an inspector that follows the selection, and cleaner editing workspaces.</p>
+<h3>New Features</h3>
+<ul><li>The Slide Editor inspector follows the selection: Presentation and Slide with nothing selected, Object and Text for a text box, and Object for an image or shape. Deselecting returns to the page used before.</li><li>Slide, Theme and Stage Editors show resize, rotate, move and text cursors over handles, objects and text. Cursors follow an object&#x27;s rotation; locked objects show no resize or move cursor.</li></ul>
+<h3>Improvements</h3>
+<ul><li>Presentation inspector: background, canvas, theme, transition, title, other names, author, copyright, CCLI, notes and music, in aligned rows with tooltips instead of long explanations.</li><li>Slide inspector: enabled state, hot key, group with its colour, background, slide theme, transition, Go to Next Timer, then Media, Video Input, MIDI and Slide Actions, each with a compact add button.</li><li>Existing actions are listed under their heading with edit, reorder and remove buttons.</li><li>Inspector headings use the same sentence-case style across the Presentation, Slide, Text and Object pages.</li><li>The selection shows only the blue outline and handles around what the object draws; the extra dotted text-box outline is gone. Wrapping, scaling, moving and resizing are unchanged.</li><li>Slides and Objects in the editor sidebars default to about 65 % and 35 %. The divider keeps a usable minimum for each, and a dragged size is remembered across restarts.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Applying a different presentation theme now replaces a slide&#x27;s own formatting with the new theme&#x27;s. Switching back uses that theme&#x27;s current defaults instead of the old changes.</li><li>A slide&#x27;s own formatting still survives editing, saving, restarting and changes to the theme it was made with. Lyrics, translations, groups, actions, timers and extra objects are kept.</li><li>Undo after applying a theme restores the earlier theme and the slide&#x27;s own formatting together. Activating a Look never changes slide formatting.</li><li>A saved sidebar layout that left the Objects panel unusably small is corrected on first open.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Formatting set on a service entry, rather than on the presentation, is not reset when the presentation&#x27;s theme changes.</li><li>Theme changes, inspector pages, cursors and sidebar sizes were verified on simulated outputs and in isolated instances. Physical outputs were not used.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.56-build.199/Axium-Vision-0.5.0-alpha.2.56-199.zip" length="51149208" type="application/octet-stream" sparkle:edSignature="01e7/Ee9NumJSZoVFQai8rIiLqpaOwJMT+/UG63vLOQu8Ejr71zn6dSC74FTgSHXQq8RoNrFgLQEMMzG3RryAw=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.55</title>
       <pubDate>Sat, 19 Dec 2026 05:59:20 +0000</pubDate>
       <sparkle:version>198</sparkle:version>
