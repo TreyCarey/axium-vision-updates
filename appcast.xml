@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.63</title>
+      <pubDate>Mon, 21 Dec 2026 18:31:14 +0000</pubDate>
+      <sparkle:version>206</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.63</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Screen canvas sizes can be typed in place and always apply, Screen Settings moves into the pane, and What&#x27;s New opens only for Stable releases.</p>
+<h3>New Features</h3>
+<ul><li>Double-click a screen&#x27;s resolution under its name to type the canvas width and height in place. Tab moves between them, Return or clicking elsewhere keeps them, Escape cancels.</li><li>Screen Settings is now a collapsible section in the screen&#x27;s pane, with role, canvas preset, aspect ratio, frame rate and transition. It remembers whether it is open.</li></ul>
+<h3>Improvements</h3>
+<ul><li>The screen name and canvas resolution share one left edge, without a chevron, and Screen Color is centred beside them.</li><li>Any supported canvas size can be entered, such as 1920 × 540 or 1080 × 1920. Presets are recognised automatically; other sizes show as Custom.</li><li>Invalid sizes show a short reason and are never used. Values pasted with separators or &quot;px&quot; are accepted.</li><li>The Hardware output tab no longer shows a miniature signal preview or routine explanations; warnings still appear when something needs attention.</li><li>The Screens pane scrolls on smaller windows so Apply and Revert always stay visible.</li><li>What&#x27;s New opens automatically only after a Stable major or minor update, once, and never during a show. Help ▸ What&#x27;s New and Help ▸ Release Notes work on every channel.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Fixed a typed canvas width or height not being applied unless Return was pressed: Tab, clicking elsewhere or closing Screen Settings left the old size while the field showed the new one.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Changing a screen&#x27;s canvas never changes its outputs&#x27; signal mode, device, Output Target, colour, keying, corner pin or audio. Check the mapping after a large change in shape.</li><li>Verified in isolated instances with simulated outputs. Physical outputs, Intel and macOS Monterey hardware were not used for this release.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.63-build.206/Axium-Vision-0.5.0-alpha.2.63-206.zip" length="52524461" type="application/octet-stream" sparkle:edSignature="7f8qhIp3WtZcxsuUc/N9u4QNij2Y8AJSXi8epPc17i2jppvQEzGsO1n+RBAnjDVDhhbSdB+2efmCiDzoOXPUBA=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.62</title>
       <pubDate>Mon, 21 Dec 2026 17:19:19 +0000</pubDate>
       <sparkle:version>205</sparkle:version>
