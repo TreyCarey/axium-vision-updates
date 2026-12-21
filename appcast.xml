@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.64</title>
+      <pubDate>Mon, 21 Dec 2026 23:35:29 +0000</pubDate>
+      <sparkle:version>208</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.64</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Themes are now one design that every screen adapts to its own resolution, and Screens settings apply as you change them.</p>
+<h3>New Features</h3>
+<ul><li>Each theme is one design. Built-in themes are made for 1920 × 1080 and every screen adapts them: 4K and 720p scale evenly, and wide or portrait screens keep the type size, band widths and top, centre or bottom position.</li><li>The Theme Editor&#x27;s Preview On menu shows the theme as any of your screens shows it. Edits made there change the theme on every screen.</li><li>Custom themes have their own Theme Canvas size, chosen in the Theme tab.</li><li>A theme can have a custom layout for one screen shape, made only with Customize for that screen. The Theme tab names it, and Use Automatic removes it.</li><li>Settings ▸ Screens applies each change as soon as you confirm it: typed values on Return, Tab or clicking elsewhere, menus and colours when chosen. The Apply and Revert buttons are gone.</li><li>The toolbar Theme popover stays open after you choose a theme, so several can be tried in a row. It closes with the Theme button, Escape or a click elsewhere in the window.</li></ul>
+<h3>Improvements</h3>
+<ul><li>Presentations made before this version look the same on every screen. Where one still uses the earlier sizing, the Theme popover offers Adapt Automatically.</li><li>Slides that held an old copy of their theme now follow the theme again and keep only the changes made on that slide.</li><li>With Fixed Width bands, changing the band width resizes the text container and dragging the container resizes the bands.</li><li>In a theme that adapts, a font size is the same number in the theme and on every screen.</li><li>When a screen setting is applied, only the outputs you changed are reconfigured. If it cannot be applied, the previous settings stay live and the reason is shown.</li><li>Deleting a screen or removing an output now asks first.</li><li>The orange &quot;Editing:&quot; description is gone from the bottom of the Slide, Theme and Stage Editors.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Fixed theme edits not reaching 1920 × 540 screens, which used a separate hidden layout. Those layouts are gone from the built-in themes.</li><li>Fixed a slide&#x27;s own layout being ignored on screens whose theme is chosen per role (Audience, Broadcast, Stage).</li><li>Fixed an edit in the Text inspector rounding other values of the same box, such as a 67.7 % band becoming 68 % when the font size was typed.</li><li>Fixed narrowing a Fixed Width band leaving its selection outline at the old, wider size.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Newly shown Bible passages and newly assigned themes adapt automatically, so on wide screens their text is larger than in earlier versions.</li><li>A custom theme from an earlier version keeps its earlier sizing on wide and portrait screens until you choose its Theme Canvas.</li><li>Unedited copies of the old wide layouts inside custom themes are kept but not used. The Theme tab lists them and can remove them.</li><li>Switching a presentation to another theme still replaces slide layouts made for the previous theme, as before.</li><li>Verified in isolated instances with simulated outputs. Physical outputs, Intel and macOS Monterey hardware were not used for this release.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.64-build.208/Axium-Vision-0.5.0-alpha.2.64-208.zip" length="53419275" type="application/octet-stream" sparkle:edSignature="iCvJKX0+28UPZuPc9xqz8qHGcYW46VZYt0k3x/XXj/y2IcXiuclNj4aLx+NwpaEh1Xl4bTxY4qpZ3BmcwF16DA=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.63</title>
       <pubDate>Mon, 21 Dec 2026 18:31:14 +0000</pubDate>
       <sparkle:version>206</sparkle:version>
