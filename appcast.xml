@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.61</title>
+      <pubDate>Mon, 21 Dec 2026 09:25:03 +0000</pubDate>
+      <sparkle:version>204</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.61</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Edit ▸ Undo now reverts exactly one change at a time, and undoing theme and formatting changes is no longer refused at random.</p>
+<h3>New Features</h3>
+<ul><li>No new features in this release; it fixes Undo and Redo for theme, formatting, slide and presentation changes.</li></ul>
+<h3>Improvements</h3>
+<ul><li>Each saved change is its own Undo step even when it is saved between clicks, such as a Slide Editor autosave, a remote control or MIDI command, or a scheduled change.</li><li>When a change is refused because the same part was changed elsewhere, the log now names the part that was changed.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Fixed one Undo sometimes reverting several separate changes together, for example the slide&#x27;s formatting along with the two theme changes made after it.</li><li>Fixed Undo sometimes being refused with &quot;changed by another editor&quot; when nothing else had changed the presentation; per-slide formatting saved in another order was taken for a change.</li><li>Fixed Undo results that depended on timing: the same steps now undo and redo the same way every time.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Undo still refuses a step when the same part of the presentation really was changed elsewhere since; the later change is kept.</li><li>Verified in isolated instances with simulated outputs. Physical outputs, Intel and macOS Monterey hardware were not used for this release.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.61-build.204/Axium-Vision-0.5.0-alpha.2.61-204.zip" length="52428425" type="application/octet-stream" sparkle:edSignature="ABmERM5RJQwoah/mZSzNA/1mHJVHuXD5QSnLlZt7s1QMRF9R39pFUVaDAhuVByWutkCzLnYS9qjUNvyWtL5hDg=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.60</title>
       <pubDate>Mon, 21 Dec 2026 07:51:24 +0000</pubDate>
       <sparkle:version>203</sparkle:version>
