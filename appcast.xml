@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.59</title>
+      <pubDate>Mon, 21 Dec 2026 00:23:10 +0000</pubDate>
+      <sparkle:version>202</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.59</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>A guided Getting Started experience for new installations, a demo workspace, setup assistants, helpful empty views and an offline Quick Start guide.</p>
+<h3>New Features</h3>
+<ul><li>Getting Started opens on a new installation: Welcome, Workspace, Screens, Audio and Ready. It needs no account or internet connection, resumes where it was left, and reopens from Help ▸ Getting Started.</li><li>Privacy &amp; Diagnostics on the Welcome page has a separate choice for each kind of report, all off until turned on, with a link to the privacy policy.</li><li>Choose Start from Scratch (a Presentations library and an empty &quot;My First Service&quot;), Import Existing Presentations, or Explore a Demo Workspace. Going back never adds content twice.</li><li>Import Existing Presentations lists the supported formats and uses the existing importer: choose files or a folder or drop them, then see what was imported, skipped or could not be read. Source files are only read.</li><li>The demo workspace adds a &quot;Demo Library&quot; and a &quot;Sample Sunday Service&quot; with original songs, English and Spanish lyrics, scripture, a sermon, motion and still backgrounds, audio, themes, a stage layout and a Look.</li><li>Help ▸ Remove Demo Content removes only what the demo added and keeps anything your own content uses, saying what was kept.</li><li>The Screens step adds Audience, Broadcast and Stage screens with names, devices, resolutions (LED wall sizes included), key and fill, and stage layouts. Hardware is optional, and new outputs stay off until turned on.</li><li>The Audio step shows the main output, bus routing and connection status, with an optional left/right test tone at a soft default level, meters and a Stop button. It never starts by itself.</li><li>What&#x27;s New shows the highlights of a significant release once, after an upgrade, waiting until nothing is on air. It reopens from Help ▸ What&#x27;s New.</li><li>The Help menu adds Getting Started, Screen and Audio Setup Assistants, Explore Demo Workspace, Quick Start Guide, User Guide, Keyboard Shortcuts, What&#x27;s New, Release Notes and Report an Issue.</li><li>An offline Quick Start Guide covers adding presentations, playlists, media, screens, themes and Looks, running a service, stage displays and AXV Mobile, using the real menu names.</li></ul>
+<h3>Improvements</h3>
+<ul><li>Empty libraries, playlists, the media browser, screen lists, stage layouts and searches now say what to do next, with a button that does it. They disappear as soon as there is content.</li><li>Help ▸ Report a Problem is now Help ▸ Report an Issue, next to the other help items.</li><li>Upgrades open normally: an existing library is never sent through Getting Started, and a new installation no longer receives the old automatic sample songs.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Opening the Stage Editor in a library with no stage layouts no longer adds one by itself; New Layout in its empty view starts one from the Lyrics + Next template.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>No software license agreement is included in this pre-release, so the Welcome page asks for no acceptance. The acceptance step is built and appears once an approved agreement is bundled.</li><li>The demo workspace creates preview-only screens when you have none; it never assigns hardware or plays anything on its own.</li><li>Verified in isolated instances with simulated outputs and virtual audio. Physical outputs were not used and the test tone was not played on a real device.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.59-build.202/Axium-Vision-0.5.0-alpha.2.59-202.zip" length="52245026" type="application/octet-stream" sparkle:edSignature="3exTr5ZnAySZdlktCaFEMycOYy3YEckMCwzepjVyRMAZ1GCEBFLLT68wXfkoDkU7brd4frwH1HfTwYQ8vxbZAg=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.58</title>
       <pubDate>Sun, 20 Dec 2026 20:07:03 +0000</pubDate>
       <sparkle:version>201</sparkle:version>
