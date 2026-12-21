@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.62</title>
+      <pubDate>Mon, 21 Dec 2026 17:19:19 +0000</pubDate>
+      <sparkle:version>205</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.62</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Boxed lyrics now have one container: the outline, handles, inspector and resizing all include the lyric bands.</p>
+<h3>New Features</h3>
+<ul><li>No new features in this release; it makes text boxes with backgrounds behave like plain text boxes in every editor.</li></ul>
+<h3>Improvements</h3>
+<ul><li>A text box with a background shows one container that includes its bands and their side padding: outline, handles, Object inspector, canvas footer and clicks all use it.</li><li>Resizing a box with Fixed Width bands resizes the bands with it, so they always fill the container; the text keeps its margins inside the band.</li><li>Setting a Fixed Width band wider in the Text inspector widens the container to match; the text area inside it does not change.</li><li>Snapping uses the container&#x27;s edges, so the bands line up with guides and other objects.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>Fixed Boxed Lyrics bands reaching past the left and right edges of the selected text box in the Slide Editor and Theme Editor.</li><li>Fixed padded and Fit Text bands extending past the selection outline by their side padding.</li><li>Fixed the canvas footer showing the text area instead of the box that is selected.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Existing themes and presentations are not rewritten: they draw exactly as before, and only the editors&#x27; container now includes the bands.</li><li>The Stage Editor has no text backgrounds, so it is unchanged.</li><li>Verified in isolated instances with simulated outputs. Physical outputs, Intel and macOS Monterey hardware were not used for this release.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.62-build.205/Axium-Vision-0.5.0-alpha.2.62-205.zip" length="52444438" type="application/octet-stream" sparkle:edSignature="AyjZZEeQkGMa1UHOE4pfP0S48sbgXfClaR7zvBtViKG+t9RAevgNnZ7Sr2keByJqnKTL6d1K4iSMtZpqVqcXAw=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.61</title>
       <pubDate>Mon, 21 Dec 2026 09:25:03 +0000</pubDate>
       <sparkle:version>204</sparkle:version>
