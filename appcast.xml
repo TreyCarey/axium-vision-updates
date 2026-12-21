@@ -5,6 +5,25 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.60</title>
+      <pubDate>Mon, 21 Dec 2026 07:51:24 +0000</pubDate>
+      <sparkle:version>203</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.60</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Five text scaling modes with one shared container geometry, edge-mounted rulers, smaller centred editor toolbars and a Stage Layouts list that is never empty.</p>
+<h3>New Features</h3>
+<ul><li>Text boxes have five scaling modes in Text ▸ Layout: None, Auto-size Container, Scale Text Up, Scale Text Down, and Scale Text Up or Down.</li><li>Auto-size Container keeps the font size and makes the box exactly as tall as its text. Drag its width to reflow; the height follows and keeps its top, middle or bottom anchor.</li><li>Scale Text Up grows text to fill its box but never below the set size; Scale Text Up or Down grows or shrinks. Shown at gives the size actually used.</li><li>The Stage Editor lists the built-in Standard layout and every built-in template from the start, with thumbnails and a Built-in badge, beside your own layouts.</li><li>Built-in stage layouts can be edited in place and returned to how they shipped with Manage ▸ Revert Built-in Layout to Original.</li></ul>
+<h3>Improvements</h3>
+<ul><li>The selection outline, handles, Object inspector numbers and the box itself are now one geometry; the outline no longer switches between two shapes while resizing.</li><li>Auto-size boxes show only side handles and a read-only height; other boxes keep eight handles that follow the pointer, with the opposite edge fixed.</li><li>Rulers are pinned to the top and left edges of the canvas in the Slide, Theme and Stage Editors, with a corner square, negative values and values past the slide.</li><li>Rulers stay in place while zooming, scrolling, fitting and resizing the window. Guides, snapping and the selected-object markers on the rulers are unchanged.</li><li>The floating editor toolbars are about 12 % smaller, centred over the canvas just below the ruler. Groups that do not fit remain in the inspector.</li><li>Opening the Stage Editor selects the layout the stage screen shows; each layout lists the screens using it, and pickers elsewhere offer the same layouts.</li><li>The Theme Editor has a Show Rulers choice in its zoom menu.</li><li>ProPresenter import reads each text box&#x27;s scaling behaviour and maps all five modes instead of treating every box as scale to fit.</li></ul>
+<h3>Bug Fixes</h3>
+<ul><li>The Stage Editor no longer opens with an empty layout list when no stage layout has been saved.</li><li>Assigning a built-in stage layout to a screen no longer creates a duplicate copy in the library.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Existing presentations keep their scaling; only boxes you change, and new imports, use the new modes.</li><li>Stage layout objects keep their own text sizing; the five scaling modes apply to slides and themes.</li><li>Standard as an editable layout matches the built-in stage drawing except the message bar, which is drawn over the next slide instead of shortening the current slide.</li><li>ProPresenter 7 scaling is read from a field identified from sample files; unknown values import as None and are counted in the import summary.</li><li>Verified in isolated instances with simulated outputs. Physical outputs, Intel and macOS Monterey hardware were not used for this release.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.60-build.203/Axium-Vision-0.5.0-alpha.2.60-203.zip" length="52399127" type="application/octet-stream" sparkle:edSignature="4XNXeI0Thb/FvGWZSVezL+4S6oN3M5SW/PesGsbZzi9xUrNgpfFUdk9bnWtkkR3MsaqX92Qy0gLUX06ShyAwAQ=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.59</title>
       <pubDate>Mon, 21 Dec 2026 00:23:10 +0000</pubDate>
       <sparkle:version>202</sparkle:version>
