@@ -5,6 +5,23 @@
     <description>Software updates for Axium Vision</description>
     <language>en</language>
     <item>
+      <title>Axium Vision 0.5.0-alpha.2.66</title>
+      <pubDate>Wed, 30 Dec 2026 22:46:11 +0000</pubDate>
+      <sparkle:version>213</sparkle:version>
+      <sparkle:shortVersionString>0.5.0-alpha.2.66</sparkle:shortVersionString>
+      <sparkle:channel>alpha</sparkle:channel>
+      <sparkle:minimumSystemVersion>12.0.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Manage digital signage from Axium Vision: publish presentations to TVs run by Axium Signage, schedule them and control what plays. Without a signage server, nothing changes.</p>
+<h3>New Features</h3>
+<ul><li>Settings ▸ Signage connects to one or more Axium Signage servers on your network with a one-time code. The credential is kept in the Keychain.</li><li>More ▸ Signage shows every display with its content, status, resolution and sync state, and controls single displays, several displays or groups.</li><li>Publish to Signage in a presentation&#x27;s menu: choose displays, review every slide and publish. Displays keep playing when Axium Vision is closed.</li><li>Slides become finished images, or silent video when they contain video. Anything a signage display cannot show, such as a clock or a live camera, is named before you publish.</li><li>Only changed slides are sent when you publish again, and presentations with unpublished changes are marked. Editing never changes what a display shows.</li><li>Temporary content can be shown at once and ended again, without changing assignments or schedules.</li><li>Schedules can be created, changed and deleted, and playback and TV power controlled, as far as each player and TV support it.</li></ul>
+<h3>Improvements</h3>
+<ul><li>Publishing slows itself down while slides or media are live, so production always comes first.</li></ul>
+<h3>Important Known Limitations</h3>
+<ul><li>Requires Axium Signage 1.4 on the server, which is not released yet. Earlier servers are recognized and refused with an explanation.</li><li>Slide controls such as Next and Go to Slide also need Axium Signage 1.4 on the player.</li><li>Signage shows slides without transitions, sound or Linked Graphics.</li><li>Verified with simulated players and TVs. Physical signage players and TV power control were not used for this release.</li></ul>
+]]></description>
+      <enclosure url="https://github.com/TreyCarey/axium-vision-updates/releases/download/v0.5.0-alpha.2.66-build.213/Axium-Vision-0.5.0-alpha.2.66-213.zip" length="55161168" type="application/octet-stream" sparkle:edSignature="lKAji07yS+Je/32p9H/n3znOsy2sdq0EvS0Pe6N//LtjuKqIV+H7Z6T1A8XT8MIU8s2SxVgQb4yCZfpl3IWmDA=="/>
+    </item>
+    <item>
       <title>Axium Vision 0.5.0-alpha.2.65</title>
       <pubDate>Fri, 25 Dec 2026 13:06:47 +0000</pubDate>
       <sparkle:version>211</sparkle:version>
